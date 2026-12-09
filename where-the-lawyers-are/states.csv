@@ -1,0 +1,596 @@
+state,state_name,practice,counties,with_focused_firm,only_other_firms,no_firm,population_2020,population_no_focused_firm,population_no_firm,focused_firms,other_firms,people_per_focused_firm,median_miles_no_focused_firm,farthest_county,farthest_miles
+AL,Alabama,estate-planning,67,17,29,21,5024279,1620710,354811,77,345,65250,33.0,Houston County,96.3
+AL,Alabama,business-law,67,13,22,32,5024279,2000744,715695,63,261,79750,37.4,Choctaw County,88.8
+AL,Alabama,family-law,67,27,17,23,5024279,983689,395804,131,245,38353,25.9,Choctaw County,81.5
+AL,Alabama,real-estate,67,18,21,28,5024279,1591394,585021,45,189,111651,32.4,Choctaw County,90.3
+AL,Alabama,employment-law,67,4,18,45,5024279,3323572,1533140,16,93,314017,69.7,Houston County,165.8
+AL,Alabama,bankruptcy,67,24,6,37,5024279,1481180,1028063,47,58,106900,26.8,Clarke County,57.3
+AL,Alabama,workers-comp,67,3,24,40,5024279,3818308,1238493,4,78,1256070,75.4,Houston County,167.0
+AL,Alabama,landlord-tenant,67,3,20,44,5024279,3994281,1212788,3,63,1674760,70.8,Henry County,175.4
+AL,Alabama,consumer-law,67,3,10,54,5024279,3738381,2219318,6,18,837380,75.5,Mobile County,208.0
+AL,Alabama,tax-law,67,2,7,58,5024279,3961405,2444639,5,12,1004856,76.5,Mobile County,205.9
+AL,Alabama,immigration,67,10,1,56,5024279,2461468,2234432,17,10,295546,45.3,Houston County,98.9
+AL,Alabama,construction-law,67,6,0,61,5024279,2862851,2862851,3,27,1674760,56.8,Houston County,102.7
+AL,Alabama,veterans-benefits,67,1,6,60,5024279,4795325,2932763,1,10,5024279,93.0,Lauderdale County,190.6
+AL,Alabama,medical-malpractice,67,1,15,51,5024279,4349558,2278876,1,37,5024279,89.7,Mobile County,209.9
+AL,Alabama,insurance-claims,67,5,8,54,5024279,3087793,2077114,5,33,1004856,66.3,Henry County,159.7
+AZ,Arizona,estate-planning,15,10,3,2,7151502,178343,82578,237,247,30175,70.0,Greenlee County,99.2
+AZ,Arizona,business-law,15,6,7,2,7151502,1205250,82578,166,380,43081,76.3,Apache County,122.2
+AZ,Arizona,family-law,15,12,0,3,7151502,130247,130247,222,134,32214,54.1,Apache County,85.8
+AZ,Arizona,real-estate,15,5,7,3,7151502,1180744,130247,73,272,97966,87.7,Apache County,122.2
+AZ,Arizona,employment-law,15,2,7,6,7151502,1687501,478524,31,121,230694,113.8,Apache County,182.5
+AZ,Arizona,bankruptcy,15,7,2,6,7151502,551599,231615,60,54,119192,77.3,Apache County,123.2
+AZ,Arizona,workers-comp,15,6,2,7,7151502,889043,734657,14,21,510822,69.8,Apache County,122.3
+AZ,Arizona,landlord-tenant,15,2,7,6,7151502,1687501,396963,8,54,893938,99.5,Apache County,190.1
+AZ,Arizona,consumer-law,15,1,1,13,7151502,2730934,1687501,11,18,650137,126.0,Apache County,182.6
+AZ,Arizona,criminal-defense,15,12,2,1,7151502,128856,66021,265,115,26987,50.6,Apache County,84.0
+AZ,Arizona,tax-law,15,3,2,10,7151502,1451292,1194139,14,43,510822,101.4,Apache County,176.6
+AZ,Arizona,immigration,15,4,1,10,7151502,1117136,913255,63,33,113516,75.9,Mohave County,123.5
+AZ,Arizona,personal-injury,15,12,0,3,7151502,92141,92141,378,189,18919,54.4,Apache County,84.0
+AZ,Arizona,disability,15,2,1,12,7151502,1687501,1542400,19,10,376395,107.2,Apache County,183.6
+AZ,Arizona,elder-law,15,3,9,3,7151502,1648968,130247,13,141,550116,80.3,Apache County,176.7
+AZ,Arizona,adoption,15,2,9,4,7151502,1687501,236964,8,99,893938,116.5,Apache County,185.0
+AZ,Arizona,construction-law,15,1,2,12,7151502,2730934,1451292,6,65,1191917,127.7,Apache County,184.5
+AZ,Arizona,veterans-benefits,15,1,3,11,7151502,6108069,1435683,1,5,7151502,148.2,Mohave County,287.7
+AZ,Arizona,medical-malpractice,15,2,3,10,7151502,1687501,1194139,5,69,1430300,114.3,Apache County,196.4
+AZ,Arizona,insurance-claims,15,1,4,10,7151502,2730934,1102310,5,56,1430300,127.8,Apache County,182.1
+AZ,Arizona,intellectual-property,15,2,4,9,7151502,1687501,827655,26,73,275058,110.5,Apache County,182.6
+CA,California,estate-planning,58,47,2,9,39538223,365975,140981,1151,536,34351,42.3,Imperial County,68.4
+CA,California,business-law,58,37,13,8,39538223,1047093,119968,1367,2478,28923,39.5,Del Norte County,116.6
+CA,California,family-law,58,44,8,6,39538223,508501,208201,1359,734,29094,44.6,Inyo County,106.4
+CA,California,real-estate,58,39,9,10,39538223,1467661,247344,553,1894,71498,34.2,Modoc County,99.5
+CA,California,employment-law,58,29,15,14,39538223,2518045,405552,840,1349,47069,50.2,Modoc County,140.5
+CA,California,bankruptcy,58,35,5,18,39538223,1400097,804733,326,374,121283,36.7,Modoc County,110.8
+CA,California,workers-comp,58,38,5,15,39538223,1126968,498613,349,225,113290,36.1,Inyo County,108.6
+CA,California,landlord-tenant,58,23,24,11,39538223,4489989,377074,122,676,324084,54.8,Del Norte County,219.9
+CA,California,consumer-law,58,20,8,30,39538223,5939075,2729699,114,188,346827,57.0,Del Norte County,238.4
+CA,California,criminal-defense,58,49,3,6,39538223,192487,90535,1126,526,35114,30.1,Modoc County,81.5
+CA,California,tax-law,58,23,7,28,39538223,4513349,2401322,130,217,304140,53.2,Inyo County,124.0
+CA,California,immigration,58,32,2,24,39538223,1989534,1745623,685,220,57720,42.8,Del Norte County,141.7
+CA,California,personal-injury,58,46,3,9,39538223,271398,203634,2028,1272,19496,36.4,Inyo County,95.9
+CA,California,disability,58,28,9,21,39538223,3941886,1802226,69,97,573018,55.0,Modoc County,164.2
+CA,California,elder-law,58,22,25,11,39538223,5266960,381476,69,798,573018,55.0,Del Norte County,178.9
+CA,California,adoption,58,6,37,15,39538223,16853697,569546,12,431,3294852,94.7,Del Norte County,258.1
+CA,California,construction-law,58,17,20,21,39538223,7700332,2118300,58,465,681694,73.4,Del Norte County,252.1
+CA,California,veterans-benefits,58,2,13,43,39538223,35365624,9148277,2,20,19769112,125.7,Del Norte County,286.0
+CA,California,medical-malpractice,58,10,13,35,39538223,12805226,4413622,21,237,1882773,61.2,Del Norte County,259.5
+CA,California,insurance-claims,58,8,23,27,39538223,18685623,2629637,18,327,2196568,85.8,Del Norte County,272.1
+CA,California,intellectual-property,58,22,8,28,39538223,5024358,2762373,276,680,143254,63.5,Del Norte County,238.1
+CO,Colorado,estate-planning,64,28,13,23,5773714,348777,120877,246,381,23470,36.5,Baca County,131.0
+CO,Colorado,business-law,64,24,16,24,5773714,459224,159625,255,494,22642,45.8,Sedgwick County,131.0
+CO,Colorado,family-law,64,26,7,31,5773714,327456,213717,282,240,20474,45.2,Baca County,131.4
+CO,Colorado,real-estate,64,23,19,22,5773714,742125,127755,107,357,53960,55.1,Sedgwick County,142.2
+CO,Colorado,employment-law,64,11,14,39,5773714,1279269,436271,52,182,111033,69.9,Baca County,162.4
+CO,Colorado,bankruptcy,64,13,8,43,5773714,739847,493545,55,59,104977,65.5,Baca County,130.9
+CO,Colorado,workers-comp,64,9,7,48,5773714,1871713,744297,15,50,384914,67.4,Baca County,162.6
+CO,Colorado,landlord-tenant,64,4,21,39,5773714,3904202,478867,6,98,962286,94.7,Montezuma County,226.6
+CO,Colorado,consumer-law,64,3,1,60,5773714,4247419,3916661,9,12,641524,94.2,Baca County,209.2
+CO,Colorado,criminal-defense,64,27,6,31,5773714,362323,242367,290,197,19909,45.4,Baca County,130.8
+CO,Colorado,tax-law,64,10,9,45,5773714,2425068,1402248,14,56,412408,77.7,Montezuma County,160.3
+CO,Colorado,immigration,64,12,1,51,5773714,1502135,1173154,67,19,86175,81.5,Baca County,160.2
+CO,Colorado,personal-injury,64,25,5,34,5773714,394049,329277,272,177,21227,44.4,Baca County,130.8
+CO,Colorado,disability,64,5,4,55,5773714,2921655,1692783,8,21,721714,90.3,Montezuma County,227.5
+CO,Colorado,elder-law,64,10,16,38,5773714,2159662,361479,15,150,384914,60.0,Baca County,162.5
+CO,Colorado,adoption,64,2,25,37,5773714,4699126,325215,2,173,2886857,133.4,Montezuma County,255.5
+CO,Colorado,construction-law,64,6,20,38,5773714,3057364,569073,12,130,481143,128.9,Montezuma County,242.7
+CO,Colorado,veterans-benefits,64,2,2,60,5773714,4787886,3341969,2,4,2886857,127.9,Montezuma County,248.9
+CO,Colorado,medical-malpractice,64,1,9,54,5773714,5058192,2157356,2,28,2886857,131.9,Montezuma County,255.1
+CO,Colorado,insurance-claims,64,4,15,45,5773714,3960659,590331,9,101,641524,68.8,Moffat County,168.4
+CO,Colorado,intellectual-property,64,11,6,47,5773714,1088295,949682,40,113,144343,110.2,Montezuma County,209.4
+DE,Delaware,estate-planning,3,3,0,0,989948,0,0,17,63,58232,,,
+DE,Delaware,business-law,3,3,0,0,989948,0,0,69,66,14347,,,
+DE,Delaware,family-law,3,3,0,0,989948,0,0,9,31,109994,,,
+DE,Delaware,real-estate,3,3,0,0,989948,0,0,19,63,52103,,,
+DE,Delaware,employment-law,3,3,0,0,989948,0,0,8,33,123744,,,
+DE,Delaware,bankruptcy,3,3,0,0,989948,0,0,12,28,82496,,,
+DE,Delaware,workers-comp,3,3,0,0,989948,0,0,2,24,494974,,,
+DE,Delaware,landlord-tenant,3,1,2,0,989948,419229,0,1,20,989948,60.4,Sussex County,75.4
+DE,Delaware,consumer-law,3,0,3,0,989948,989948,0,0,7,,,,
+DE,Delaware,tax-law,3,1,0,2,989948,419229,419229,1,7,989948,59.7,Sussex County,74.7
+DE,Delaware,immigration,3,2,0,1,989948,181851,181851,4,2,247487,28.5,Kent County,28.5
+FL,Florida,estate-planning,67,44,11,12,21538187,612906,221729,955,995,22553,22.6,Franklin County,60.4
+FL,Florida,business-law,67,35,14,18,21538187,1659495,397706,815,2029,26427,29.4,Franklin County,60.2
+FL,Florida,family-law,67,44,9,14,21538187,553291,240287,1027,844,20972,28.1,Franklin County,60.2
+FL,Florida,real-estate,67,45,7,15,21538187,616532,300205,710,1736,30335,24.1,Franklin County,60.4
+FL,Florida,employment-law,67,20,19,28,21538187,5482716,1035693,134,521,160733,38.5,Holmes County,86.8
+FL,Florida,bankruptcy,67,35,5,27,21538187,1279574,742437,255,340,84463,32.6,Hamilton County,62.9
+FL,Florida,workers-comp,67,28,16,23,21538187,2914085,670552,104,235,207098,33.7,Washington County,82.6
+FL,Florida,landlord-tenant,67,12,29,26,21538187,9915563,1055122,22,640,979008,60.0,Escambia County,181.2
+FL,Florida,consumer-law,67,23,8,36,21538187,4057811,2189822,55,128,391603,37.5,Bay County,74.3
+FL,Florida,criminal-defense,67,47,4,16,21538187,460343,312162,868,584,24814,26.2,Franklin County,55.8
+FL,Florida,tax-law,67,20,15,32,21538187,6882666,2308596,62,166,347390,37.2,Jefferson County,95.0
+FL,Florida,immigration,67,29,4,34,21538187,3035366,1847654,504,190,42734,31.8,Jefferson County,104.0
+FL,Florida,personal-injury,67,49,3,15,21538187,414662,323311,1613,933,13353,24.4,Taylor County,41.6
+FL,Florida,disability,67,27,14,26,21538187,3517683,674723,67,116,321465,35.5,Hamilton County,69.0
+FL,Florida,elder-law,67,32,10,25,21538187,2090647,740158,127,421,169592,40.9,Holmes County,85.3
+FL,Florida,construction-law,67,14,20,33,21538187,8199368,1888850,57,344,377863,43.3,Dixie County,87.5
+FL,Florida,veterans-benefits,67,10,18,39,21538187,13682661,2877364,8,58,2692273,52.1,Gadsden County,149.0
+FL,Florida,medical-malpractice,67,12,26,29,21538187,9544544,1076486,28,332,769221,54.7,Escambia County,182.8
+FL,Florida,insurance-claims,67,23,16,28,21538187,4241076,1323693,64,368,336534,32.8,Franklin County,60.3
+FL,Florida,intellectual-property,67,21,11,35,21538187,5043129,1746525,98,330,219777,39.4,Holmes County,87.3
+GA,Georgia,estate-planning,159,56,47,56,10711908,1993417,617550,268,718,39970,21.4,Seminole County,54.0
+GA,Georgia,business-law,159,35,50,74,10711908,3187984,1039260,318,791,33685,26.2,Johnson County,54.0
+GA,Georgia,family-law,159,59,34,66,10711908,1689920,848467,381,445,28115,22.7,Bacon County,54.2
+GA,Georgia,real-estate,159,54,33,72,10711908,2122853,1040443,244,483,43901,23.2,Clay County,49.4
+GA,Georgia,employment-law,159,10,29,120,10711908,7046923,2999322,61,238,175605,51.6,Seminole County,150.4
+GA,Georgia,bankruptcy,159,48,12,99,10711908,2244564,1628940,108,104,99184,23.4,Seminole County,53.1
+GA,Georgia,workers-comp,159,26,32,101,10711908,4588866,1964497,63,201,170030,28.2,Dade County,74.6
+GA,Georgia,landlord-tenant,159,4,37,118,10711908,8518199,3135092,5,122,2142382,79.2,Thomas County,207.2
+GA,Georgia,consumer-law,159,8,11,140,10711908,7386395,5362600,18,23,595106,63.4,Chatham County,188.0
+GA,Georgia,criminal-defense,159,64,27,68,10711908,1677220,898349,448,403,23911,19.3,Quitman County,41.4
+GA,Georgia,tax-law,159,6,12,141,10711908,6856022,5338694,22,61,486905,69.6,Camden County,183.9
+GA,Georgia,immigration,159,17,11,131,10711908,5098632,3760782,121,44,88528,42.1,Quitman County,118.4
+GA,Georgia,personal-injury,159,91,10,58,10711908,853731,682120,957,530,11193,19.3,Schley County,37.5
+GA,Georgia,disability,159,20,29,110,10711908,5426727,2537097,23,56,465735,36.9,Seminole County,134.2
+GA,Georgia,elder-law,159,22,42,95,10711908,4523130,1680310,29,211,369376,34.8,Quitman County,92.6
+GA,Georgia,construction-law,159,5,26,128,10711908,7984370,4069571,8,71,1338988,67.0,Burke County,137.4
+GA,Georgia,veterans-benefits,159,4,12,143,10711908,7958657,6132968,5,21,2142382,78.4,Brooks County,206.5
+GA,Georgia,medical-malpractice,159,4,37,118,10711908,8545538,3404903,18,181,595106,75.8,Brooks County,206.2
+GA,Georgia,insurance-claims,159,1,23,135,10711908,9645198,4494622,3,59,3570636,100.3,Camden County,253.6
+GA,Georgia,intellectual-property,159,10,12,137,10711908,6160397,4509367,58,135,184688,54.0,Seminole County,150.1
+ID,Idaho,estate-planning,44,12,10,22,1839106,453163,215964,49,152,37533,39.5,Idaho County,95.4
+ID,Idaho,business-law,44,11,10,23,1839106,495189,228990,35,126,52546,42.9,Idaho County,114.0
+ID,Idaho,family-law,44,12,10,22,1839106,439195,219603,50,84,36782,44.7,Lemhi County,129.1
+ID,Idaho,real-estate,44,7,14,23,1839106,710860,257023,15,102,122607,60.8,Twin Falls County,116.3
+ID,Idaho,employment-law,44,2,10,32,1839106,1220175,453108,6,46,306518,89.7,Boundary County,355.8
+ID,Idaho,bankruptcy,44,8,4,32,1839106,573899,414254,11,23,167191,47.4,Lemhi County,134.9
+ID,Idaho,workers-comp,44,2,11,31,1839106,1302049,440442,5,19,367821,115.3,Bear Lake County,263.1
+ID,Idaho,landlord-tenant,44,0,12,32,1839106,1839106,509813,0,31,,,,
+ID,Idaho,consumer-law,44,0,5,39,1839106,1839106,1014445,0,2,,,,
+ID,Idaho,tax-law,44,1,7,36,1839106,1344139,827970,2,11,919553,180.7,Boundary County,356.3
+ID,Idaho,immigration,44,6,0,38,1839106,679670,679670,15,3,122607,55.2,Idaho County,141.4
+IL,Illinois,estate-planning,102,47,35,20,12812508,1136996,224883,398,1125,32192,24.0,Wabash County,58.4
+IL,Illinois,business-law,102,24,43,35,12812508,1976076,479432,525,1210,24405,33.1,Lawrence County,94.3
+IL,Illinois,family-law,102,45,28,29,12812508,1016084,310481,542,546,23639,22.7,Edwards County,43.9
+IL,Illinois,real-estate,102,30,43,29,12812508,2306160,314273,477,1064,26861,33.5,Wabash County,101.2
+IL,Illinois,employment-law,102,10,21,71,12812508,4140635,1633910,107,429,119743,44.0,Lawrence County,99.7
+IL,Illinois,bankruptcy,102,24,7,71,12812508,1858464,1474063,109,188,117546,29.5,Hancock County,82.8
+IL,Illinois,workers-comp,102,21,27,54,12812508,2436217,1110613,81,310,158179,33.1,Lawrence County,80.9
+IL,Illinois,landlord-tenant,102,2,42,58,12812508,6604090,1157972,18,351,711806,167.0,Alexander County,326.9
+IL,Illinois,consumer-law,102,4,8,90,12812508,5834057,3655449,14,46,915179,138.3,Alexander County,314.7
+IL,Illinois,criminal-defense,102,41,29,32,12812508,1224779,453043,391,420,32769,24.2,Jo Daviess County,48.4
+IL,Illinois,tax-law,102,6,8,88,12812508,4797138,4025735,35,104,366072,91.2,Massac County,143.6
+IL,Illinois,immigration,102,6,7,89,12812508,4906046,3679986,165,59,77652,94.8,Massac County,248.2
+IL,Illinois,personal-injury,102,57,13,32,12812508,795872,435305,695,459,18435,19.8,Iroquois County,42.6
+IL,Illinois,disability,102,18,8,76,12812508,3113815,2305883,33,57,388258,34.7,Warren County,75.6
+IL,Illinois,elder-law,102,8,35,59,12812508,4748146,1288986,27,213,474537,48.6,Henderson County,138.8
+IL,Illinois,adoption,102,6,58,38,12812508,5305710,504011,11,405,1164773,62.7,Massac County,185.0
+IL,Illinois,construction-law,102,5,10,87,12812508,4883164,3283630,14,159,915179,159.4,Alexander County,311.5
+IL,Illinois,veterans-benefits,102,3,6,93,12812508,6538353,4970433,3,9,4270836,110.9,Hardin County,237.7
+IL,Illinois,medical-malpractice,102,3,32,67,12812508,6651671,1380098,15,302,854167,97.0,Alexander County,220.9
+IL,Illinois,insurance-claims,102,2,13,87,12812508,6604090,2861800,7,49,1830358,168.6,Alexander County,326.4
+IL,Illinois,intellectual-property,102,6,15,81,12812508,5293691,2626096,89,229,143961,69.8,Alexander County,184.4
+IA,Iowa,estate-planning,99,34,50,15,3190369,1219487,153748,60,236,53173,24.4,Allamakee County,62.7
+IA,Iowa,business-law,99,16,47,36,3190369,1499210,566471,36,148,88621,38.6,Fremont County,98.8
+IA,Iowa,family-law,99,20,34,45,3190369,1316540,655880,55,134,58007,27.5,Allamakee County,62.6
+IA,Iowa,real-estate,99,9,54,36,3190369,1905093,521428,17,141,187669,46.6,Fremont County,107.1
+IA,Iowa,employment-law,99,3,17,79,3190369,2293000,1383500,9,49,354485,65.6,Lyon County,172.7
+IA,Iowa,bankruptcy,99,9,16,74,3190369,1891291,1306817,17,33,187669,39.5,Worth County,76.2
+IA,Iowa,workers-comp,99,13,11,75,3190369,1620263,1185437,21,50,151922,38.1,Dickinson County,79.6
+IA,Iowa,landlord-tenant,99,0,14,85,3190369,3190369,1493700,0,25,,,,
+IA,Iowa,consumer-law,99,3,4,92,3190369,2493490,2063749,3,6,1063456,73.8,Clinton County,158.4
+IA,Iowa,tax-law,99,2,22,75,3190369,2687935,1358497,2,24,1595184,76.7,Lyon County,179.2
+IA,Iowa,immigration,99,6,1,92,3190369,2097529,2057424,10,7,319037,58.8,Lyon County,161.9
+IA,Iowa,construction-law,99,0,9,90,3190369,3190369,1914500,0,14,,,,
+IA,Iowa,veterans-benefits,99,0,6,93,3190369,3190369,2023177,0,2,,,,
+IA,Iowa,medical-malpractice,99,3,7,89,3190369,2439173,1814156,3,21,1063456,61.5,Mitchell County,133.0
+IA,Iowa,insurance-claims,99,0,4,95,3190369,3190369,2262050,0,8,,,,
+KS,Kansas,estate-planning,105,25,31,49,2937880,900063,227665,79,160,37188,32.4,Norton County,66.6
+KS,Kansas,business-law,105,11,31,63,2937880,1312630,381354,53,143,55432,53.4,Cheyenne County,187.0
+KS,Kansas,family-law,105,20,24,61,2937880,759871,353942,69,118,42578,43.0,Cheyenne County,133.9
+KS,Kansas,real-estate,105,4,31,70,2937880,1618028,496088,10,104,293788,95.7,Cheyenne County,267.9
+KS,Kansas,employment-law,105,4,10,91,2937880,1506499,1020726,11,48,267080,97.3,Cheyenne County,278.0
+KS,Kansas,bankruptcy,105,7,3,95,2937880,1332408,1264668,13,18,225991,65.5,Cheyenne County,168.1
+KS,Kansas,workers-comp,105,5,8,92,2937880,1554826,1109805,7,29,419697,87.4,Cheyenne County,277.2
+KS,Kansas,landlord-tenant,105,2,13,90,2937880,1804193,1033980,3,30,979293,106.8,Cheyenne County,277.1
+KS,Kansas,consumer-law,105,1,3,101,2937880,2328017,1663026,1,8,2937880,191.6,Morton County,405.5
+KS,Kansas,tax-law,105,1,7,97,2937880,2328017,1440328,4,12,734470,184.9,Morton County,398.0
+KS,Kansas,immigration,105,5,0,100,2937880,1546621,1546621,13,1,225991,78.6,Morton County,246.4
+KY,Kentucky,estate-planning,120,31,34,55,4505836,1646015,754022,72,277,62581,24.8,Pike County,69.4
+KY,Kentucky,business-law,120,18,30,72,4505836,2189471,1283142,63,171,71521,27.5,Letcher County,89.9
+KY,Kentucky,family-law,120,28,39,53,4505836,1777279,701437,95,209,47430,24.8,Pike County,65.4
+KY,Kentucky,real-estate,120,17,41,62,4505836,2662695,900782,34,149,132525,23.9,Letcher County,73.4
+KY,Kentucky,employment-law,120,3,26,91,4505836,3332422,1753660,14,91,321845,58.1,Pike County,119.9
+KY,Kentucky,bankruptcy,120,19,20,81,4505836,2170774,1431990,29,47,155374,23.5,Boyd County,77.1
+KY,Kentucky,workers-comp,120,6,32,82,4505836,3055348,1394180,12,71,375486,53.3,Fulton County,221.7
+KY,Kentucky,landlord-tenant,120,2,17,101,4505836,3400297,2407878,2,31,2252918,70.5,Fulton County,221.0
+KY,Kentucky,consumer-law,120,4,3,113,4505836,3138532,3022729,5,12,901167,59.5,Fulton County,227.0
+KY,Kentucky,tax-law,120,0,6,114,4505836,4505836,3046556,0,11,,,,
+KY,Kentucky,immigration,120,3,6,111,4505836,3231233,2686489,10,12,450584,68.2,Fulton County,221.4
+KY,Kentucky,construction-law,120,2,5,113,4505836,3629791,3038902,2,16,2252918,94.8,Fulton County,221.9
+KY,Kentucky,veterans-benefits,120,0,8,112,4505836,4505836,2862166,0,6,,,,
+KY,Kentucky,medical-malpractice,120,3,16,101,4505836,3335263,2164701,3,59,1501945,55.3,Fulton County,227.4
+KY,Kentucky,insurance-claims,120,3,22,95,4505836,3355812,2044772,4,32,1126459,53.3,Fulton County,183.8
+ME,Maine,estate-planning,16,13,2,1,1362359,101734,16800,38,97,35852,37.0,Piscataquis County,63.0
+ME,Maine,business-law,16,6,9,1,1362359,404860,16800,31,62,43947,44.2,Aroostook County,93.2
+ME,Maine,family-law,16,7,5,4,1362359,417615,127828,31,81,43947,29.7,Aroostook County,132.1
+ME,Maine,real-estate,16,8,6,2,1362359,388921,67277,16,81,85147,43.6,Piscataquis County,74.4
+ME,Maine,employment-law,16,4,3,9,1362359,612537,388060,5,20,272472,63.4,Aroostook County,174.7
+ME,Maine,bankruptcy,16,4,2,10,1362359,658420,467673,5,12,272472,50.3,Aroostook County,132.0
+ME,Maine,workers-comp,16,4,4,8,1362359,787810,315927,5,8,272472,55.2,Aroostook County,157.0
+ME,Maine,landlord-tenant,16,1,10,5,1362359,1251220,167435,2,28,681180,59.8,Aroostook County,196.5
+ME,Maine,consumer-law,16,0,1,15,1362359,1362359,1059290,0,5,,,,
+ME,Maine,tax-law,16,0,6,10,1362359,1362359,564642,0,8,,,,
+ME,Maine,immigration,16,2,1,13,1362359,1024053,871854,4,3,340590,63.7,Aroostook County,190.3
+MD,Maryland,estate-planning,24,18,5,1,6177224,242036,24620,189,439,32684,23.2,Somerset County,38.6
+MD,Maryland,business-law,24,13,10,1,6177224,787044,24620,167,495,36989,27.7,Garrett County,83.0
+MD,Maryland,family-law,24,18,5,1,6177224,310873,24620,249,334,24808,41.8,Garrett County,82.9
+MD,Maryland,real-estate,24,18,5,1,6177224,398748,24620,89,332,69407,22.5,Washington County,24.3
+MD,Maryland,employment-law,24,9,9,6,6177224,1175916,297482,48,149,128692,35.5,Garrett County,100.1
+MD,Maryland,bankruptcy,24,13,7,4,6177224,918538,190888,57,105,108372,20.8,Garrett County,82.8
+MD,Maryland,workers-comp,24,11,8,5,6177224,1073536,155791,18,140,343179,28.2,Dorchester County,48.2
+MD,Maryland,landlord-tenant,24,3,17,4,6177224,4023171,199734,3,83,2059075,41.2,Garrett County,131.6
+MD,Maryland,consumer-law,24,5,4,15,6177224,2119458,1449799,6,25,1029537,35.8,Garrett County,118.2
+MD,Maryland,criminal-defense,24,20,2,2,6177224,190888,57913,199,304,31041,15.1,St. Mary's County,21.9
+MD,Maryland,tax-law,24,9,5,10,6177224,1308259,609830,21,46,294154,28.1,Garrett County,84.2
+MD,Maryland,immigration,24,10,4,10,6177224,1135368,714132,97,42,63683,32.1,Garrett County,82.9
+MD,Maryland,personal-injury,24,17,5,2,6177224,225848,57913,294,361,21011,22.1,Caroline County,35.6
+MD,Maryland,disability,24,6,9,9,6177224,3226760,505177,14,32,441230,25.5,Garrett County,83.0
+MD,Maryland,elder-law,24,10,9,5,6177224,1841645,142681,18,91,343179,33.5,Garrett County,81.3
+MD,Maryland,adoption,24,2,20,2,6177224,4260628,53426,2,186,3088612,43.5,Garrett County,120.9
+MD,Maryland,construction-law,24,6,8,10,6177224,1787141,763427,8,58,772153,37.7,Garrett County,119.4
+MD,Maryland,veterans-benefits,24,2,3,19,6177224,4260628,2372849,2,4,3088612,46.5,Garrett County,117.8
+MD,Maryland,medical-malpractice,24,7,10,7,6177224,1632436,256428,16,141,386076,36.3,Garrett County,82.8
+MD,Maryland,insurance-claims,24,0,9,15,6177224,6177224,1435928,0,24,,,,
+MD,Maryland,intellectual-property,24,7,2,15,6177224,1515424,1323193,29,60,213008,35.6,Garrett County,99.8
+MA,Massachusetts,estate-planning,14,14,0,0,7029917,0,0,360,792,19528,,,
+MA,Massachusetts,business-law,14,11,3,0,7029917,105884,0,318,778,22107,14.8,Nantucket County,25.6
+MA,Massachusetts,family-law,14,13,0,1,7029917,20600,20600,336,393,20922,12.4,Dukes County,12.4
+MA,Massachusetts,real-estate,14,14,0,0,7029917,0,0,371,682,18949,,,
+MA,Massachusetts,employment-law,14,10,2,2,7029917,234910,34855,97,291,72473,23.2,Berkshire County,30.1
+MA,Massachusetts,bankruptcy,14,12,0,2,7029917,34855,34855,69,99,101883,23.6,Nantucket County,27.5
+MA,Massachusetts,workers-comp,14,7,5,2,7029917,1092039,34855,22,115,319542,44.3,Berkshire County,72.7
+MA,Massachusetts,landlord-tenant,14,7,6,1,7029917,1573925,20600,20,208,351496,27.9,Nantucket County,79.6
+MA,Massachusetts,consumer-law,14,6,3,5,7029917,2067525,397218,11,35,639083,35.5,Nantucket County,67.1
+MA,Massachusetts,criminal-defense,14,12,1,1,7029917,85284,14255,244,230,28811,18.4,Nantucket County,22.4
+MA,Massachusetts,tax-law,14,8,3,3,7029917,863043,105884,20,53,351496,44.4,Berkshire County,71.2
+MA,Massachusetts,immigration,14,9,1,4,7029917,397218,234910,128,48,54921,26.4,Berkshire County,33.4
+MA,Massachusetts,personal-injury,14,13,0,1,7029917,20600,20600,324,355,21697,12.5,Dukes County,12.5
+MA,Massachusetts,disability,14,10,2,2,7029917,392877,34855,16,83,439370,32.3,Nantucket County,47.8
+MA,Massachusetts,elder-law,14,11,2,1,7029917,105884,71029,64,257,109842,19.5,Nantucket County,27.5
+MA,Massachusetts,adoption,14,1,12,1,7029917,6867609,20600,1,157,7029917,82.4,Nantucket County,148.2
+MA,Massachusetts,construction-law,14,6,6,2,7029917,2162024,91629,7,67,1004274,42.9,Nantucket County,77.4
+MA,Massachusetts,veterans-benefits,14,1,1,12,7029917,6231981,4599979,2,1,3514958,64.3,Berkshire County,110.2
+MA,Massachusetts,medical-malpractice,14,4,8,2,7029917,3343179,34855,9,81,781102,62.6,Berkshire County,96.9
+MA,Massachusetts,insurance-claims,14,3,7,4,7029917,5207562,234910,3,47,2343306,30.1,Nantucket County,88.3
+MA,Massachusetts,intellectual-property,14,8,2,4,7029917,928037,234910,55,110,127817,31.6,Dukes County,42.1
+MI,Michigan,estate-planning,83,56,14,13,10077331,521394,153911,372,707,27090,28.9,Schoolcraft County,66.6
+MI,Michigan,business-law,83,26,33,24,10077331,2081624,411483,268,663,37602,32.5,Gogebic County,114.0
+MI,Michigan,family-law,83,46,18,19,10077331,969639,304018,339,514,29727,31.1,Keweenaw County,89.2
+MI,Michigan,real-estate,83,21,42,20,10077331,3066069,358488,90,639,111970,32.1,Keweenaw County,88.0
+MI,Michigan,employment-law,83,12,19,52,10077331,3599994,1745866,57,202,176795,50.0,Gogebic County,233.3
+MI,Michigan,bankruptcy,83,29,14,40,10077331,1784611,1089204,109,123,92453,32.9,Gogebic County,113.3
+MI,Michigan,workers-comp,83,11,13,59,10077331,4178933,2654331,19,51,530386,48.6,Gogebic County,241.9
+MI,Michigan,landlord-tenant,83,3,33,47,10077331,6351401,1984367,8,141,1259666,88.2,Keweenaw County,327.3
+MI,Michigan,consumer-law,83,4,6,73,10077331,6340917,4510139,11,28,916121,90.5,Keweenaw County,316.1
+MI,Michigan,criminal-defense,83,42,16,25,10077331,1113275,557759,324,326,31103,31.7,Alcona County,72.3
+MI,Michigan,tax-law,83,10,11,62,10077331,4191226,2436636,18,62,559852,63.3,Keweenaw County,324.5
+MI,Michigan,immigration,83,11,3,69,10077331,3994980,3452442,56,29,179952,50.8,Gogebic County,241.5
+MI,Michigan,personal-injury,83,35,16,32,10077331,1603152,831912,282,273,35735,29.3,Luce County,76.5
+MI,Michigan,disability,83,16,16,51,10077331,3347340,2048495,40,74,251933,34.1,Gogebic County,234.7
+MI,Michigan,elder-law,83,33,24,26,10077331,2179976,497798,53,342,190138,28.3,Keweenaw County,108.0
+MI,Michigan,adoption,83,2,51,30,10077331,8780635,676932,2,216,5038666,85.0,Gogebic County,232.7
+MI,Michigan,construction-law,83,3,15,65,10077331,7263745,3049213,5,83,2015466,86.4,Keweenaw County,330.8
+MI,Michigan,veterans-benefits,83,1,10,72,10077331,9815661,3839971,1,22,10077331,138.3,Keweenaw County,382.5
+MI,Michigan,medical-malpractice,83,6,13,64,10077331,4988386,3053988,9,73,1119703,75.8,Keweenaw County,330.2
+MI,Michigan,insurance-claims,83,2,13,68,10077331,8430678,3722531,5,38,2015466,136.5,Gogebic County,416.2
+MI,Michigan,intellectual-property,83,9,3,71,10077331,4971803,3651370,39,73,258393,54.9,Gogebic County,234.1
+MN,Minnesota,estate-planning,87,36,35,16,5706494,1081029,204460,200,369,28532,27.2,Lake of the Woods County,91.1
+MN,Minnesota,business-law,87,26,39,22,5706494,1184021,330318,157,368,36347,34.0,Kittson County,125.2
+MN,Minnesota,family-law,87,34,26,27,5706494,878126,339344,220,206,25939,40.7,Lake of the Woods County,113.4
+MN,Minnesota,real-estate,87,30,34,23,5706494,1471812,279228,59,277,96720,29.4,Kittson County,142.1
+MN,Minnesota,employment-law,87,6,22,59,5706494,3258568,1274803,40,147,142662,89.6,Kittson County,299.2
+MN,Minnesota,bankruptcy,87,15,8,64,5706494,1833903,1267107,32,36,178328,43.2,Kittson County,205.9
+MN,Minnesota,workers-comp,87,11,11,65,5706494,2534209,1551201,28,47,203803,56.1,Kittson County,125.2
+MN,Minnesota,landlord-tenant,87,2,32,53,5706494,4061042,1314107,2,77,2853247,106.9,Kittson County,294.3
+MN,Minnesota,consumer-law,87,3,5,79,5706494,3714285,2478326,9,10,634055,87.9,Kittson County,253.9
+MN,Minnesota,criminal-defense,87,29,13,45,5706494,1106188,740051,164,118,34796,33.6,Cook County,106.1
+MN,Minnesota,tax-law,87,2,8,77,5706494,3872577,2687092,8,26,713312,107.1,Kittson County,309.4
+MN,Minnesota,immigration,87,8,2,77,5706494,2579279,2388322,63,20,90579,69.3,Kittson County,251.7
+MN,Minnesota,personal-injury,87,29,18,40,5706494,1350109,556433,134,143,42586,28.9,Cook County,103.2
+MN,Minnesota,disability,87,5,13,69,5706494,3262637,1854175,11,25,518772,85.8,Kittson County,253.9
+MN,Minnesota,elder-law,87,7,42,38,5706494,3208959,628606,16,145,356656,53.4,Kittson County,265.6
+MN,Minnesota,adoption,87,2,46,39,5706494,4262082,691793,2,149,2853247,112.0,Kittson County,310.4
+MN,Minnesota,construction-law,87,2,17,68,5706494,3872577,2013028,5,59,1141299,111.2,Kittson County,309.2
+MN,Minnesota,veterans-benefits,87,0,1,86,5706494,5706494,4424929,0,1,,,,
+MN,Minnesota,medical-malpractice,87,2,9,76,5706494,3872577,2396920,6,29,951082,112.3,Kittson County,310.3
+MN,Minnesota,insurance-claims,87,1,4,82,5706494,4424929,3363126,1,16,5706494,109.8,Kittson County,307.3
+MN,Minnesota,intellectual-property,87,10,6,71,5706494,2172580,1715607,44,52,129693,81.3,Kittson County,254.0
+MS,Mississippi,estate-planning,82,15,31,36,2961279,1519901,531240,29,189,102113,36.3,Wilkinson County,100.4
+MS,Mississippi,business-law,82,13,24,45,2961279,1720779,722136,50,135,59226,44.5,Wilkinson County,103.2
+MS,Mississippi,family-law,82,30,15,37,2961279,971339,567131,63,128,47004,26.1,Washington County,73.6
+MS,Mississippi,real-estate,82,21,16,45,2961279,1261732,797649,36,108,82258,29.0,Lauderdale County,55.8
+MS,Mississippi,employment-law,82,7,10,65,2961279,2060705,1388099,7,49,423040,48.8,Wilkinson County,103.9
+MS,Mississippi,bankruptcy,82,20,3,59,2961279,1223163,1125120,28,34,105760,26.9,Coahoma County,55.3
+MS,Mississippi,workers-comp,82,3,19,60,2961279,2520693,1241646,4,62,740320,62.8,Jackson County,155.7
+MS,Mississippi,landlord-tenant,82,0,10,72,2961279,2961279,1888124,0,16,,,,
+MS,Mississippi,consumer-law,82,3,7,72,2961279,2522274,1833844,3,17,987093,64.0,Lowndes County,126.3
+MS,Mississippi,tax-law,82,4,6,72,2961279,2731003,2021892,3,9,987093,49.0,Wilkinson County,111.8
+MS,Mississippi,immigration,82,10,1,71,2961279,1695782,1668005,13,9,227791,42.3,Wilkinson County,94.3
+MO,Missouri,estate-planning,115,44,33,38,6154913,1226075,423745,191,402,32225,25.3,Vernon County,53.4
+MO,Missouri,business-law,115,19,35,61,6154913,2229185,805645,133,382,46278,37.0,Putnam County,107.0
+MO,Missouri,family-law,115,40,28,47,6154913,1145918,542464,215,295,28628,24.9,Atchison County,55.1
+MO,Missouri,real-estate,115,13,49,53,6154913,3463510,673991,33,318,186513,45.2,Putnam County,111.5
+MO,Missouri,employment-law,115,8,18,89,6154913,3356371,1679777,43,166,143138,51.6,Putnam County,111.6
+MO,Missouri,bankruptcy,115,15,11,89,6154913,2272152,1759347,50,67,123098,42.7,Putnam County,108.7
+MO,Missouri,workers-comp,115,12,28,75,6154913,2933303,1312900,36,183,170970,41.3,Putnam County,111.3
+MO,Missouri,landlord-tenant,115,2,23,90,6154913,4849210,2428011,4,63,1538728,154.6,Atchison County,295.8
+MO,Missouri,consumer-law,115,7,6,102,6154913,3185744,2380219,17,34,362054,59.2,Dunklin County,163.7
+MO,Missouri,criminal-defense,115,42,28,45,6154913,1166879,488646,225,267,27355,26.3,Atchison County,54.7
+MO,Missouri,tax-law,115,2,5,108,6154913,4849210,3243832,4,32,1538728,154.6,Atchison County,297.6
+MO,Missouri,immigration,115,8,2,105,6154913,3422602,2718425,24,16,256455,62.2,Dunklin County,163.7
+MO,Missouri,personal-injury,115,48,21,46,6154913,998324,494256,438,294,14052,25.1,Harrison County,57.4
+MO,Missouri,disability,115,11,12,92,6154913,2753048,1920590,21,35,293091,50.2,Dunklin County,169.4
+MO,Missouri,elder-law,115,15,31,69,6154913,2849835,1171956,24,154,256455,44.6,Mississippi County,126.4
+MO,Missouri,adoption,115,5,55,55,6154913,4548924,667841,9,250,683879,58.8,Pemiscot County,168.3
+MO,Missouri,construction-law,115,1,9,105,6154913,5150788,2723664,1,36,6154913,153.9,Atchison County,298.4
+MO,Missouri,veterans-benefits,115,0,7,108,6154913,6154913,3419570,0,14,,,,
+MO,Missouri,medical-malpractice,115,3,23,89,6154913,4132006,1749116,5,105,1230983,99.6,Taney County,185.8
+MO,Missouri,insurance-claims,115,2,11,102,6154913,4433584,2997701,2,49,3077456,101.0,Taney County,180.8
+MO,Missouri,intellectual-property,115,6,3,106,6154913,3473038,3305765,16,45,384682,73.0,Dunklin County,169.4
+NE,Nebraska,estate-planning,93,27,23,43,1961504,587977,156714,55,149,35664,30.6,Banner County,108.0
+NE,Nebraska,business-law,93,15,25,53,1961504,823501,218495,28,124,70054,36.1,Cherry County,105.6
+NE,Nebraska,family-law,93,11,32,50,1961504,627395,207244,40,103,49038,42.3,Cherry County,142.5
+NE,Nebraska,real-estate,93,4,36,53,1961504,1305573,414214,9,93,217945,66.2,Sioux County,212.8
+NE,Nebraska,employment-law,93,1,8,84,1961504,1376978,855755,3,27,653835,143.1,Sioux County,397.5
+NE,Nebraska,bankruptcy,93,6,6,81,1961504,869928,732399,13,14,150885,59.0,Sioux County,270.0
+NE,Nebraska,workers-comp,93,3,8,82,1961504,1018286,612874,10,29,196150,94.2,Keya Paha County,210.9
+NE,Nebraska,landlord-tenant,93,0,20,73,1961504,1961504,508230,0,32,,,,
+NE,Nebraska,consumer-law,93,0,4,89,1961504,1961504,855431,0,5,,,,
+NE,Nebraska,tax-law,93,1,5,87,1961504,1376978,1001809,2,10,980752,149.2,Sioux County,401.9
+NE,Nebraska,immigration,93,3,1,89,1961504,991475,973866,9,4,217945,77.7,Sioux County,298.0
+NH,New Hampshire,estate-planning,10,7,3,0,1377529,205220,0,47,96,29309,18.0,Coos County,64.7
+NH,New Hampshire,business-law,10,6,4,0,1377529,188143,0,32,86,43048,27.9,Carroll County,41.6
+NH,New Hampshire,family-law,10,7,3,0,1377529,172493,0,33,63,41743,33.1,Coos County,78.0
+NH,New Hampshire,real-estate,10,8,2,0,1377529,162157,0,32,75,43048,26.9,Coos County,33.6
+NH,New Hampshire,employment-law,10,3,5,2,1377529,563958,81375,5,33,275506,36.6,Coos County,110.8
+NH,New Hampshire,bankruptcy,10,4,2,4,1377529,418409,200896,8,21,172191,36.7,Coos County,80.8
+NH,New Hampshire,workers-comp,10,2,7,1,1377529,800784,43063,2,28,688764,38.0,Coos County,100.8
+NH,New Hampshire,landlord-tenant,10,1,8,1,1377529,1063353,31268,1,35,1377529,62.5,Coos County,116.7
+NH,New Hampshire,consumer-law,10,1,1,8,1377529,1063353,909545,2,1,688764,47.4,Coos County,111.3
+NH,New Hampshire,tax-law,10,3,0,7,1377529,486608,486608,2,3,688764,40.9,Coos County,96.0
+NH,New Hampshire,immigration,10,2,0,8,1377529,640416,640416,4,0,344382,43.0,Coos County,110.7
+NM,New Mexico,estate-planning,33,7,9,17,2117522,736193,283411,36,85,58820,71.1,Union County,144.0
+NM,New Mexico,business-law,33,6,8,19,2117522,809817,362826,28,104,75626,70.7,Union County,148.0
+NM,New Mexico,family-law,33,9,3,21,2117522,566088,425565,42,47,50417,68.7,Union County,148.1
+NM,New Mexico,real-estate,33,5,6,22,2117522,1037775,493839,12,57,176460,81.2,Hidalgo County,250.6
+NM,New Mexico,employment-law,33,3,5,25,2117522,1066694,705347,12,40,176460,95.7,Lea County,196.6
+NM,New Mexico,bankruptcy,33,3,6,24,2117522,1066694,694653,6,14,352920,96.7,Lea County,197.0
+NM,New Mexico,workers-comp,33,3,5,25,2117522,1211800,722838,9,14,235280,97.8,Hidalgo County,252.2
+NM,New Mexico,landlord-tenant,33,0,2,31,2117522,2117522,1412893,0,6,,,,
+NM,New Mexico,consumer-law,33,1,0,32,2117522,1441078,1441078,3,1,705841,137.2,Hidalgo County,251.2
+NM,New Mexico,tax-law,33,1,2,30,2117522,1441078,1066694,1,7,2117522,136.2,Hidalgo County,257.2
+NM,New Mexico,immigration,33,3,0,30,2117522,1066694,1066694,6,7,352920,96.5,Lea County,199.0
+NY,New York,estate-planning,62,38,22,2,20201249,1338631,51712,390,951,51798,24.0,Franklin County,44.2
+NY,New York,business-law,62,31,25,6,20201249,1973965,242969,359,1241,56271,26.9,St. Lawrence County,54.8
+NY,New York,family-law,62,46,9,7,20201249,735163,232044,460,535,43916,25.5,St. Lawrence County,45.0
+NY,New York,real-estate,62,49,9,4,20201249,636711,83401,462,986,43726,24.1,St. Lawrence County,54.2
+NY,New York,employment-law,62,17,17,28,20201249,4072147,1596360,160,391,126258,31.9,Clinton County,115.7
+NY,New York,bankruptcy,62,41,3,18,20201249,1078335,839522,120,178,168344,24.6,Essex County,55.0
+NY,New York,workers-comp,62,33,9,20,20201249,1615028,912003,69,165,292772,26.0,Essex County,57.0
+NY,New York,landlord-tenant,62,11,31,20,20201249,6003141,1054317,44,314,459119,51.1,Clinton County,138.2
+NY,New York,consumer-law,62,6,16,40,20201249,12034385,3394964,11,47,1836477,77.2,Chautauqua County,173.2
+NY,New York,criminal-defense,62,40,10,12,20201249,1240426,556173,336,290,60123,23.7,St. Lawrence County,54.5
+NY,New York,tax-law,62,9,13,40,20201249,10089447,4721723,36,101,561146,51.1,St. Lawrence County,116.5
+NY,New York,immigration,62,15,6,41,20201249,4194165,3061927,292,131,69182,53.1,Clinton County,137.0
+NY,New York,personal-injury,62,48,7,7,20201249,591421,184345,861,512,23463,22.5,Essex County,43.6
+NY,New York,disability,62,21,19,22,20201249,3197278,1266793,37,91,545980,31.6,Warren County,60.6
+NY,New York,elder-law,62,23,23,16,20201249,3186137,788642,101,280,200012,29.1,Clinton County,115.5
+NY,New York,adoption,62,6,43,13,20201249,11657014,615461,10,220,2020125,75.8,Clinton County,222.1
+NY,New York,construction-law,62,5,20,37,20201249,14345338,4162388,6,109,3366875,100.9,Chautauqua County,290.3
+NY,New York,veterans-benefits,62,0,12,50,20201249,20201249,5229715,0,14,,,,
+NY,New York,medical-malpractice,62,17,22,23,20201249,7252160,1201009,24,281,841719,37.8,Clinton County,99.5
+NY,New York,insurance-claims,62,3,20,39,20201249,16026842,2815235,4,46,5050312,111.6,Clinton County,275.1
+NY,New York,intellectual-property,62,12,14,36,20201249,6714972,4535064,73,171,276729,48.0,Clinton County,137.0
+NC,North Carolina,estate-planning,100,55,36,9,10439388,1950429,109489,190,448,54944,21.2,Northampton County,55.9
+NC,North Carolina,business-law,100,32,47,21,10439388,3635252,648097,73,340,143005,25.9,Ashe County,64.6
+NC,North Carolina,family-law,100,55,24,21,10439388,1359246,340143,296,276,35268,20.0,Hyde County,49.0
+NC,North Carolina,real-estate,100,72,17,11,10439388,987480,274070,193,322,54090,16.3,Hyde County,51.5
+NC,North Carolina,employment-law,100,6,31,63,10439388,6961301,2647188,24,91,434974,56.5,Dare County,160.4
+NC,North Carolina,bankruptcy,100,32,16,52,10439388,3234716,1850051,57,43,183147,24.4,Cherokee County,91.2
+NC,North Carolina,workers-comp,100,18,34,48,10439388,5166060,1696223,26,140,401515,29.6,Cherokee County,90.7
+NC,North Carolina,landlord-tenant,100,1,46,53,10439388,9309978,2792560,1,75,10439388,106.6,Cherokee County,309.0
+NC,North Carolina,consumer-law,100,1,5,94,10439388,10322055,8607991,1,6,10439388,105.6,Cherokee County,345.4
+NC,North Carolina,criminal-defense,100,63,19,18,10439388,1114182,292989,282,250,37019,18.6,Hyde County,39.6
+NC,North Carolina,tax-law,100,6,13,81,10439388,7171999,4992233,7,32,1491341,47.7,Cherokee County,181.3
+NC,North Carolina,immigration,100,17,7,76,10439388,4881134,4338635,62,17,168377,29.1,Currituck County,96.3
+NC,North Carolina,personal-injury,100,61,15,24,10439388,1178264,502547,257,251,40620,18.6,Hyde County,49.9
+NC,North Carolina,disability,100,18,29,53,10439388,5243368,2225918,24,55,434974,27.6,Dare County,96.6
+NC,North Carolina,elder-law,100,12,40,48,10439388,7360186,1972177,20,132,521969,29.9,Carteret County,101.0
+NC,North Carolina,adoption,100,5,58,37,10439388,8808466,1054811,4,217,2609847,47.9,Dare County,177.6
+NC,North Carolina,construction-law,100,4,27,69,10439388,8345931,4477119,3,50,3479796,83.0,Dare County,227.4
+NC,North Carolina,veterans-benefits,100,2,13,85,10439388,8999073,5255915,2,14,5219694,79.7,Cherokee County,182.1
+NC,North Carolina,medical-malpractice,100,5,19,76,10439388,7594191,4213094,5,32,2087878,48.0,Brunswick County,117.1
+NC,North Carolina,insurance-claims,100,2,16,82,10439388,9098204,4979605,2,29,5219694,92.0,Cherokee County,181.8
+NC,North Carolina,intellectual-property,100,11,7,82,10439388,5984559,5110050,31,28,336754,51.8,Cherokee County,180.6
+OH,Ohio,estate-planning,88,54,24,10,11799448,1513065,253857,226,304,52210,20.1,Lawrence County,31.6
+OH,Ohio,business-law,88,31,44,13,11799448,4041302,412937,80,302,147493,21.1,Meigs County,57.5
+OH,Ohio,family-law,88,54,28,6,11799448,1426472,156166,255,336,46272,20.5,Highland County,30.6
+OH,Ohio,real-estate,88,30,45,13,11799448,5031109,503644,48,349,245822,22.2,Ashtabula County,44.2
+OH,Ohio,employment-law,88,10,38,40,11799448,6086201,2183164,46,103,256510,38.3,Lawrence County,95.3
+OH,Ohio,bankruptcy,88,36,19,33,11799448,2812464,1258393,103,92,114558,22.7,Meigs County,52.9
+OH,Ohio,workers-comp,88,24,31,33,11799448,4132575,1416234,33,71,357559,25.9,Belmont County,54.9
+OH,Ohio,landlord-tenant,88,2,51,35,11799448,10906025,2272983,2,118,5899724,77.2,Ashtabula County,178.9
+OH,Ohio,consumer-law,88,3,12,73,11799448,8673515,6385572,2,16,5899724,54.4,Williams County,130.3
+OH,Ohio,criminal-defense,88,50,22,16,11799448,1684957,524509,219,249,53879,20.6,Williams County,49.4
+OH,Ohio,tax-law,88,6,15,67,11799448,7194354,4592645,8,27,1474931,44.4,Monroe County,99.7
+OH,Ohio,immigration,88,11,4,73,11799448,5420884,5164599,46,11,256510,39.8,Lawrence County,96.9
+OH,Ohio,personal-injury,88,62,12,14,11799448,1225460,361017,235,288,50210,18.1,Athens County,32.1
+OH,Ohio,disability,88,24,20,44,11799448,4153241,2077685,19,36,621024,27.9,Monroe County,73.1
+OH,Ohio,elder-law,88,22,37,29,11799448,4175711,1159671,33,127,357559,25.1,Williams County,55.9
+OH,Ohio,adoption,88,1,71,16,11799448,11697242,541035,1,267,11799448,96.7,Ashtabula County,192.4
+OH,Ohio,construction-law,88,0,20,68,11799448,11799448,5365374,0,24,,,,
+OH,Ohio,veterans-benefits,88,1,9,78,11799448,10534631,6921370,1,10,11799448,128.4,Hamilton County,223.2
+OH,Ohio,medical-malpractice,88,4,25,59,11799448,8295543,3697036,5,83,2359890,59.7,Williams County,128.5
+OH,Ohio,insurance-claims,88,0,19,69,11799448,11799448,4778632,0,30,,,,
+OH,Ohio,intellectual-property,88,9,13,66,11799448,6449801,4740620,24,30,491644,37.2,Lawrence County,93.9
+OK,Oklahoma,estate-planning,77,25,24,28,3959353,1176735,313674,104,275,38071,29.1,McCurtain County,118.0
+OK,Oklahoma,business-law,77,12,23,42,3959353,1627967,748704,69,193,57382,40.8,Cimarron County,258.2
+OK,Oklahoma,family-law,77,22,25,30,3959353,1085088,347424,104,199,38071,33.5,Cimarron County,174.4
+OK,Oklahoma,real-estate,77,10,34,33,3959353,2189369,496616,14,156,282811,43.1,Cimarron County,230.4
+OK,Oklahoma,employment-law,77,2,5,70,3959353,2493782,2065079,3,60,1319784,78.7,Cimarron County,290.4
+OK,Oklahoma,bankruptcy,77,7,8,62,3959353,1875951,1517363,24,48,164973,51.5,Cimarron County,274.5
+OK,Oklahoma,workers-comp,77,3,12,62,3959353,2198254,1577365,13,40,304566,69.3,Cimarron County,287.3
+OK,Oklahoma,landlord-tenant,77,0,10,67,3959353,3959353,2143896,0,24,,,,
+OK,Oklahoma,consumer-law,77,3,0,74,3959353,2198254,2198254,5,5,791871,71.2,Cimarron County,288.7
+OK,Oklahoma,tax-law,77,2,7,68,3959353,2493782,2045691,7,19,565622,77.8,Cimarron County,289.2
+OK,Oklahoma,immigration,77,5,1,71,3959353,1995483,1943028,24,3,164973,61.1,Cimarron County,274.6
+OK,Oklahoma,construction-law,77,3,7,67,3959353,2339377,1758325,4,21,989838,77.0,Cimarron County,282.6
+OK,Oklahoma,veterans-benefits,77,0,3,74,3959353,3959353,2372657,0,4,,,,
+OK,Oklahoma,medical-malpractice,77,1,6,70,3959353,3163061,2021794,4,35,989838,96.2,Cimarron County,286.5
+OK,Oklahoma,insurance-claims,77,1,15,61,3959353,3163061,1427550,2,62,1979676,100.1,Cimarron County,292.5
+OR,Oregon,estate-planning,36,23,3,10,4237256,218668,104237,153,210,27694,78.4,Harney County,121.2
+OR,Oregon,business-law,36,16,10,10,4237256,795575,105529,119,204,35607,61.5,Umatilla County,134.6
+OR,Oregon,family-law,36,23,3,10,4237256,204627,97021,115,99,36846,46.5,Harney County,131.6
+OR,Oregon,real-estate,36,11,14,11,4237256,1312054,130907,40,180,105931,64.8,Malheur County,149.9
+OR,Oregon,employment-law,36,6,12,18,4237256,1760698,496714,31,87,136686,95.9,Wallowa County,230.6
+OR,Oregon,bankruptcy,36,12,0,24,4237256,804172,804172,25,25,169490,74.4,Wallowa County,228.1
+OR,Oregon,workers-comp,36,6,9,21,4237256,1711109,543431,15,21,282484,85.8,Wallowa County,228.2
+OR,Oregon,landlord-tenant,36,4,8,24,4237256,2358983,839584,8,33,529657,137.0,Malheur County,291.1
+OR,Oregon,consumer-law,36,4,4,28,4237256,2176796,1180239,5,11,847451,85.7,Malheur County,273.3
+OR,Oregon,tax-law,36,6,2,28,4237256,1711109,1141930,8,25,529657,88.3,Wallowa County,230.4
+OR,Oregon,immigration,36,7,1,28,4237256,1377727,1336655,26,12,162971,91.4,Wallowa County,227.6
+OR,Oregon,construction-law,36,2,7,27,4237256,3000427,1009841,7,39,605322,129.9,Malheur County,292.0
+OR,Oregon,veterans-benefits,36,0,2,34,4237256,4237256,3075908,0,2,,,,
+OR,Oregon,medical-malpractice,36,3,8,25,4237256,2400055,913144,6,26,706209,137.0,Malheur County,293.8
+OR,Oregon,insurance-claims,36,2,6,28,4237256,3617602,1587237,2,21,2118628,87.2,Wallowa County,229.4
+PA,Pennsylvania,estate-planning,67,49,14,4,13002700,760491,33756,353,952,36835,23.5,Potter County,40.9
+PA,Pennsylvania,business-law,67,30,25,12,13002700,2083505,305781,310,851,41944,28.6,McKean County,77.9
+PA,Pennsylvania,family-law,67,45,15,7,13002700,764305,119038,361,563,36019,23.2,McKean County,52.3
+PA,Pennsylvania,real-estate,67,32,26,9,13002700,2015138,193749,125,741,104022,23.6,Cameron County,42.7
+PA,Pennsylvania,employment-law,67,16,26,25,13002700,4278941,938324,76,364,171088,34.8,McKean County,77.9
+PA,Pennsylvania,bankruptcy,67,39,5,23,13002700,1447526,1085355,101,140,128740,23.9,Bradford County,45.8
+PA,Pennsylvania,workers-comp,67,33,17,17,13002700,2417655,544179,74,234,175712,29.2,McKean County,65.7
+PA,Pennsylvania,landlord-tenant,67,2,37,28,13002700,10752365,1536520,2,154,6501350,135.4,Erie County,292.8
+PA,Pennsylvania,consumer-law,67,11,20,36,13002700,6340935,2578138,28,73,464382,50.2,Potter County,101.7
+PA,Pennsylvania,criminal-defense,67,40,16,11,13002700,1239992,322887,317,393,41018,22.6,Potter County,57.6
+PA,Pennsylvania,tax-law,67,7,14,46,13002700,7179328,3252029,19,100,684353,74.7,Tioga County,146.6
+PA,Pennsylvania,immigration,67,15,6,46,13002700,4685235,3958707,76,39,171088,44.2,McKean County,101.6
+PA,Pennsylvania,personal-injury,67,53,8,6,13002700,434953,88048,476,534,27317,21.4,Potter County,30.6
+PA,Pennsylvania,disability,67,14,30,23,13002700,6175935,969635,23,130,565335,47.5,Potter County,116.6
+PA,Pennsylvania,elder-law,67,32,14,21,13002700,2319193,936551,55,183,236413,27.3,McKean County,55.3
+PA,Pennsylvania,adoption,67,4,52,11,13002700,10497892,306540,4,450,3250675,66.1,Greene County,148.2
+PA,Pennsylvania,construction-law,67,4,14,49,13002700,9285094,4618990,7,79,1857529,60.0,McKean County,120.2
+PA,Pennsylvania,veterans-benefits,67,2,13,52,13002700,11686564,7300942,1,17,13002700,121.1,Pike County,241.4
+PA,Pennsylvania,medical-malpractice,67,12,28,27,13002700,6315894,1624476,29,232,448369,38.7,Erie County,90.8
+PA,Pennsylvania,insurance-claims,67,2,23,42,13002700,10148325,2950506,3,83,4334233,93.5,Tioga County,166.3
+PA,Pennsylvania,intellectual-property,67,15,10,42,13002700,4923837,3044227,46,107,282667,44.8,Potter County,112.2
+TN,Tennessee,estate-planning,95,34,42,19,6910840,1682028,289189,172,542,40179,20.5,Perry County,39.0
+TN,Tennessee,business-law,95,19,41,35,6910840,2532475,731791,139,429,49718,28.2,Hardin County,86.2
+TN,Tennessee,family-law,95,50,27,18,6910840,960361,267159,266,361,25981,20.0,Hardin County,48.4
+TN,Tennessee,real-estate,95,29,38,28,6910840,2090449,526825,75,313,92145,22.3,Lake County,38.9
+TN,Tennessee,employment-law,95,9,18,68,6910840,3654542,2335071,38,153,181864,34.6,Pickett County,70.5
+TN,Tennessee,bankruptcy,95,25,9,61,6910840,2058431,1569849,69,67,100157,23.4,Wayne County,43.9
+TN,Tennessee,workers-comp,95,2,27,66,6910840,5828749,1834156,2,68,3455420,75.4,Johnson County,216.4
+TN,Tennessee,landlord-tenant,95,3,30,62,6910840,5254399,1705208,3,85,2303613,60.2,Johnson County,119.9
+TN,Tennessee,consumer-law,95,3,4,88,6910840,5468259,3891570,7,13,987263,59.8,Shelby County,174.8
+TN,Tennessee,criminal-defense,95,40,22,33,6910840,1295578,565602,187,253,36956,20.6,Lake County,53.9
+TN,Tennessee,tax-law,95,5,3,87,6910840,4675015,3582111,6,23,1151807,72.2,Johnson County,260.0
+TN,Tennessee,immigration,95,9,3,83,6910840,3533512,3268786,46,16,150236,40.6,Johnson County,124.1
+TN,Tennessee,personal-injury,95,35,26,34,6910840,1490269,666329,220,273,31413,20.8,Wayne County,50.6
+TN,Tennessee,disability,95,21,15,59,6910840,2367495,1497947,38,53,181864,24.9,Lake County,64.8
+TN,Tennessee,elder-law,95,12,28,55,6910840,3591634,1299798,19,185,363728,31.3,Hamilton County,68.8
+TN,Tennessee,adoption,95,10,56,29,6910840,4268905,506899,13,292,531603,37.6,Shelby County,169.6
+TN,Tennessee,construction-law,95,1,15,79,6910840,6544633,3010612,1,47,6910840,119.8,Shelby County,266.4
+TN,Tennessee,veterans-benefits,95,2,8,85,6910840,6411632,4070253,2,9,3455420,95.3,Shelby County,265.1
+TN,Tennessee,medical-malpractice,95,6,11,78,6910840,5408359,2509075,5,49,1382168,45.6,Shelby County,179.1
+TN,Tennessee,insurance-claims,95,7,4,84,6910840,3964865,3681830,2,24,3455420,43.0,Johnson County,131.7
+TN,Tennessee,intellectual-property,95,6,4,85,6910840,4167397,3529684,21,58,329088,43.7,Weakley County,104.8
+TX,Texas,estate-planning,254,101,68,85,29145505,2038672,605521,1199,2393,24308,37.5,Presidio County,169.5
+TX,Texas,business-law,254,76,56,122,29145505,2910268,1092503,1807,1787,16129,36.6,Presidio County,169.6
+TX,Texas,family-law,254,103,43,108,29145505,1917548,893330,1259,906,23150,33.4,Presidio County,148.8
+TX,Texas,real-estate,254,86,48,120,29145505,3001422,1159664,565,1358,51585,33.7,Brewster County,112.5
+TX,Texas,employment-law,254,30,34,190,29145505,7471722,3686876,217,654,134311,52.0,Presidio County,169.3
+TX,Texas,bankruptcy,254,48,8,198,29145505,5642015,4060820,204,198,142870,43.4,Pecos County,194.9
+TX,Texas,workers-comp,254,17,18,219,29145505,10922464,5847368,39,106,747321,60.8,Lipscomb County,206.8
+TX,Texas,landlord-tenant,254,7,47,200,29145505,15903732,4562072,12,305,2428792,129.0,El Paso County,507.7
+TX,Texas,consumer-law,254,13,35,206,29145505,11146968,6434237,47,133,620117,90.0,Cameron County,237.1
+TX,Texas,criminal-defense,254,98,30,126,29145505,1865552,1093167,1318,684,22113,37.5,Presidio County,169.6
+TX,Texas,tax-law,254,20,18,216,29145505,9718337,6705236,104,149,280245,58.8,Presidio County,179.1
+TX,Texas,immigration,254,41,6,207,29145505,5315329,4811336,555,129,52514,43.8,Presidio County,172.1
+TX,Texas,personal-injury,254,114,22,118,29145505,1586557,1079157,1969,839,14802,33.2,Brewster County,111.2
+TX,Texas,disability,254,30,6,218,29145505,7037019,6154461,59,39,493992,49.1,Presidio County,169.7
+TX,Texas,elder-law,254,30,47,177,29145505,9150637,3347036,62,349,470089,55.4,Brewster County,233.6
+TX,Texas,adoption,254,9,101,144,29145505,23395410,1902356,12,906,2428792,89.9,El Paso County,444.2
+TX,Texas,construction-law,254,17,34,203,29145505,11588394,4837814,64,295,455399,69.5,El Paso County,244.5
+TX,Texas,veterans-benefits,254,6,21,227,29145505,17957956,8508932,8,23,3643188,117.5,El Paso County,488.4
+TX,Texas,medical-malpractice,254,10,33,211,29145505,15958945,5109504,15,198,1943034,102.4,El Paso County,485.5
+TX,Texas,insurance-claims,254,10,33,211,29145505,13530868,5496265,40,251,728638,93.9,Dallam County,383.9
+TX,Texas,intellectual-property,254,20,20,214,29145505,10571043,5614201,184,406,158399,79.5,Presidio County,279.1
+UT,Utah,estate-planning,29,12,5,12,3271616,275926,130016,80,166,40895,68.2,San Juan County,148.7
+UT,Utah,business-law,29,7,7,15,3271616,446287,240140,73,183,44817,92.4,San Juan County,206.2
+UT,Utah,family-law,29,12,5,12,3271616,203434,102215,98,135,33384,73.9,San Juan County,148.6
+UT,Utah,real-estate,29,4,7,18,3271616,1204343,340716,11,118,297420,84.8,San Juan County,200.7
+UT,Utah,employment-law,29,3,6,20,3271616,1354281,456504,14,50,233687,109.7,Washington County,232.8
+UT,Utah,bankruptcy,29,5,1,23,3271616,851323,793657,22,33,148710,76.9,San Juan County,200.4
+UT,Utah,workers-comp,29,4,0,25,3271616,984477,984477,4,9,817904,77.7,San Juan County,209.8
+UT,Utah,landlord-tenant,29,2,6,21,3271616,2349994,431769,3,29,1090539,98.3,Washington County,228.1
+UT,Utah,consumer-law,29,2,2,25,3271616,1906099,1510722,3,2,1090539,87.6,San Juan County,208.8
+UT,Utah,tax-law,29,3,4,22,3271616,1543420,446287,12,18,272635,82.8,San Juan County,200.7
+UT,Utah,immigration,29,6,1,22,3271616,549100,534582,27,11,121171,87.8,San Juan County,207.3
+UT,Utah,construction-law,29,2,4,23,3271616,1426979,708510,2,21,1635808,101.0,Washington County,230.6
+UT,Utah,veterans-benefits,29,2,1,26,3271616,1426979,1064300,3,1,1090539,110.9,Washington County,233.4
+UT,Utah,medical-malpractice,29,1,5,23,3271616,2086378,693578,1,14,3271616,108.3,Washington County,251.6
+UT,Utah,insurance-claims,29,1,2,26,3271616,2086378,1064300,1,12,3271616,113.1,Washington County,257.2
+VA,Virginia,estate-planning,133,55,52,26,8631393,1852327,481090,202,521,42730,20.6,Lee County,89.6
+VA,Virginia,business-law,133,41,56,36,8631393,2479519,736789,209,541,41299,20.9,Mecklenburg County,65.9
+VA,Virginia,family-law,133,55,47,31,8631393,1716916,604828,249,406,34664,21.1,Mecklenburg County,57.0
+VA,Virginia,real-estate,133,44,56,33,8631393,2783617,669998,103,406,83800,20.1,Grayson County,48.4
+VA,Virginia,employment-law,133,15,22,96,8631393,4875243,2742274,47,148,183647,31.9,Lee County,176.5
+VA,Virginia,bankruptcy,133,41,8,84,8631393,2888374,1858613,55,77,156934,21.3,Lee County,77.8
+VA,Virginia,workers-comp,133,20,30,83,8631393,4220756,1974065,25,88,345256,30.5,Lee County,153.1
+VA,Virginia,landlord-tenant,133,2,45,86,8631393,7384155,2496587,2,117,4315696,81.3,Lee County,177.1
+VA,Virginia,consumer-law,133,7,10,116,8631393,6324002,4568437,9,19,959044,42.9,Lee County,225.4
+VA,Virginia,criminal-defense,133,69,24,40,8631393,1446084,941808,275,317,31387,16.0,Dickenson County,35.2
+VA,Virginia,tax-law,133,7,19,107,8631393,6698611,4011220,11,47,784672,49.8,Lee County,180.4
+VA,Virginia,immigration,133,21,5,107,8631393,3907036,3283766,130,45,66395,28.9,Lee County,174.5
+VA,Virginia,personal-injury,133,70,23,40,8631393,1389258,787411,262,265,32944,15.2,Highland County,29.2
+VA,Virginia,disability,133,14,36,83,8631393,6936032,1967667,9,40,959044,28.4,Mecklenburg County,67.7
+VA,Virginia,elder-law,133,24,48,61,8631393,3301594,1343942,27,189,319681,30.2,Lee County,175.5
+VA,Virginia,adoption,133,5,71,57,8631393,6521374,1267463,5,240,1726279,50.1,Nottoway County,108.3
+VA,Virginia,construction-law,133,3,25,105,8631393,7130046,3305846,7,60,1233056,87.1,Lee County,277.5
+VA,Virginia,veterans-benefits,133,2,20,111,8631393,8377527,5497970,2,16,4315696,81.5,Lee County,197.4
+VA,Virginia,medical-malpractice,133,6,30,97,8631393,7417402,2749305,6,73,1438566,39.6,Lee County,180.0
+VA,Virginia,insurance-claims,133,0,16,117,8631393,8631393,4917186,0,18,,,,
+VA,Virginia,intellectual-property,133,21,13,99,8631393,4123315,3299161,85,80,101546,29.8,Lee County,154.1
+WA,Washington,estate-planning,39,26,8,5,7705281,326365,52758,296,417,26031,30.4,Ferry County,64.9
+WA,Washington,business-law,39,16,14,9,7705281,946548,195663,223,403,34553,42.3,Asotin County,95.8
+WA,Washington,family-law,39,23,7,9,7705281,501279,188510,288,233,26754,29.9,Pend Oreille County,60.5
+WA,Washington,real-estate,39,20,13,6,7705281,906948,59936,114,381,67590,36.1,Okanogan County,78.4
+WA,Washington,employment-law,39,9,12,18,7705281,1861719,571108,56,179,137594,51.5,Asotin County,98.1
+WA,Washington,bankruptcy,39,14,3,22,7705281,1056663,802830,58,70,132850,45.0,Okanogan County,119.3
+WA,Washington,workers-comp,39,11,5,23,7705281,1253494,785669,44,46,175120,50.1,Okanogan County,114.2
+WA,Washington,landlord-tenant,39,5,19,15,7705281,2643869,549439,11,113,700480,66.8,Benton County,139.6
+WA,Washington,consumer-law,39,4,4,31,7705281,4166109,2134233,8,19,963160,67.7,Benton County,139.6
+WA,Washington,criminal-defense,39,24,6,9,7705281,348966,209023,230,142,33501,37.9,Okanogan County,82.0
+WA,Washington,tax-law,39,7,7,25,7705281,2551227,1480955,19,39,405541,106.3,Asotin County,256.6
+WA,Washington,immigration,39,11,3,25,7705281,1536152,1326807,94,35,81971,45.0,Okanogan County,81.9
+WA,Washington,personal-injury,39,24,5,10,7705281,400150,193248,416,235,18522,34.7,Okanogan County,78.3
+WA,Washington,disability,39,10,8,21,7705281,2342878,829218,27,24,285381,49.0,Okanogan County,122.5
+WA,Washington,elder-law,39,15,7,17,7705281,914545,544632,33,114,233493,52.4,Okanogan County,119.3
+WA,Washington,construction-law,39,3,11,25,7705281,4392956,1118244,5,70,1541056,73.0,Benton County,139.2
+WA,Washington,veterans-benefits,39,2,6,31,7705281,6280840,2035372,2,9,3852640,94.8,Asotin County,259.1
+WA,Washington,medical-malpractice,39,3,8,28,7705281,4656684,1448157,6,65,1284214,89.5,Asotin County,260.4
+WA,Washington,insurance-claims,39,3,12,24,7705281,4068310,1111163,6,72,1284214,76.9,Benton County,139.8
+WA,Washington,intellectual-property,39,6,6,27,7705281,2436996,1392570,38,88,202771,61.8,Okanogan County,119.4
+WI,Wisconsin,estate-planning,72,45,17,10,5893718,653746,173949,170,329,34669,26.0,Florence County,62.4
+WI,Wisconsin,business-law,72,27,27,18,5893718,1308076,386807,112,273,52622,34.1,Bayfield County,117.5
+WI,Wisconsin,family-law,72,33,24,15,5893718,1080014,273470,136,215,43336,29.7,Iron County,61.7
+WI,Wisconsin,real-estate,72,26,30,16,5893718,1942191,312200,58,286,101616,32.0,Florence County,62.2
+WI,Wisconsin,employment-law,72,10,19,43,5893718,3065787,1282583,24,100,245572,42.6,Bayfield County,127.5
+WI,Wisconsin,bankruptcy,72,28,7,37,5893718,1231524,978091,50,55,117874,33.0,Bayfield County,104.7
+WI,Wisconsin,workers-comp,72,10,15,47,5893718,2904572,1552801,17,50,346689,37.8,Bayfield County,123.3
+WI,Wisconsin,landlord-tenant,72,3,27,42,5893718,4726967,1326872,3,76,1964573,81.7,Florence County,194.0
+WI,Wisconsin,consumer-law,72,5,7,60,5893718,4556293,2729843,6,18,982286,50.1,Vilas County,128.9
+WI,Wisconsin,criminal-defense,72,40,7,25,5893718,830132,601467,146,134,40368,27.8,Sawyer County,48.6
+WI,Wisconsin,tax-law,72,2,14,56,5893718,4887932,2223100,4,35,1473430,79.3,Marinette County,159.1
+WI,Wisconsin,immigration,72,5,7,60,5893718,3788568,2520188,26,11,226681,73.1,Douglas County,231.6
+WI,Wisconsin,personal-injury,72,36,9,27,5893718,891672,551147,138,113,42708,26.8,Ashland County,52.4
+WI,Wisconsin,disability,72,10,7,55,5893718,3116225,2309724,15,22,392915,39.7,Douglas County,110.8
+WI,Wisconsin,elder-law,72,10,26,36,5893718,3414141,988578,13,98,453363,37.2,Florence County,96.8
+WI,Wisconsin,adoption,72,1,38,33,5893718,5486740,870832,1,123,5893718,128.6,Douglas County,292.1
+WI,Wisconsin,construction-law,72,1,13,58,5893718,4954229,2640605,1,36,5893718,144.7,Douglas County,306.7
+WI,Wisconsin,veterans-benefits,72,0,5,67,5893718,5893718,3838625,0,5,,,,
+WI,Wisconsin,medical-malpractice,72,1,8,63,5893718,4954229,3639101,1,20,5893718,144.9,Douglas County,306.9
+WI,Wisconsin,insurance-claims,72,0,12,60,5893718,5893718,2947054,0,23,,,,
+WI,Wisconsin,intellectual-property,72,5,5,62,5893718,3786501,3119441,12,24,491143,64.5,Florence County,166.1

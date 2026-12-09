@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Where the lawyers are: law firm offices by US county and practice"
+type: dataset
+authors:
+  - name: "Verified Lawyers"
+    website: "https://verifiedlawyers.org/"
+version: "2026-12-09"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+url: "https://verifiedlawyers.org/where-the-lawyers-are/"
+repository-code: "https://verifiedlawyers.org/data/"

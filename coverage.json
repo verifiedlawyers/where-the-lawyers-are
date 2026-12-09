@@ -1,0 +1,5855 @@
+{
+ "release": "2026-12-09",
+ "as_of": "2026-12-02",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Verified Lawyers, verifiedlawyers.org, CC BY 4.0. Quotes from firm websites belong to the firms.",
+ "page": "https://verifiedlawyers.org/method/coverage/",
+ "records": [
+  {
+   "state": "AL",
+   "practice": "all",
+   "records": 887,
+   "website_read": 887,
+   "quote_a_fact": 886,
+   "counties_with_a_local_firm": 48,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "estate-planning",
+   "records": 422,
+   "website_read": 422,
+   "quote_a_fact": 422,
+   "counties_with_a_local_firm": 46,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "family-law",
+   "records": 376,
+   "website_read": 376,
+   "quote_a_fact": 375,
+   "counties_with_a_local_firm": 44,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "real-estate",
+   "records": 234,
+   "website_read": 234,
+   "quote_a_fact": 234,
+   "counties_with_a_local_firm": 39,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "landlord-tenant",
+   "records": 66,
+   "website_read": 66,
+   "quote_a_fact": 66,
+   "counties_with_a_local_firm": 23,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "business-law",
+   "records": 324,
+   "website_read": 324,
+   "quote_a_fact": 324,
+   "counties_with_a_local_firm": 35,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "employment-law",
+   "records": 109,
+   "website_read": 109,
+   "quote_a_fact": 109,
+   "counties_with_a_local_firm": 22,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "bankruptcy",
+   "records": 105,
+   "website_read": 105,
+   "quote_a_fact": 105,
+   "counties_with_a_local_firm": 30,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "workers-comp",
+   "records": 82,
+   "website_read": 82,
+   "quote_a_fact": 82,
+   "counties_with_a_local_firm": 27,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "consumer-law",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 13,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "tax-law",
+   "records": 17,
+   "website_read": 17,
+   "quote_a_fact": 17,
+   "counties_with_a_local_firm": 9,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "immigration",
+   "records": 27,
+   "website_read": 27,
+   "quote_a_fact": 27,
+   "counties_with_a_local_firm": 11,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "construction-law",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 6,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "veterans-benefits",
+   "records": 11,
+   "website_read": 11,
+   "quote_a_fact": 11,
+   "counties_with_a_local_firm": 7,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "medical-malpractice",
+   "records": 38,
+   "website_read": 38,
+   "quote_a_fact": 38,
+   "counties_with_a_local_firm": 16,
+   "counties": 67
+  },
+  {
+   "state": "AL",
+   "practice": "insurance-claims",
+   "records": 38,
+   "website_read": 38,
+   "quote_a_fact": 38,
+   "counties_with_a_local_firm": 13,
+   "counties": 67
+  },
+  {
+   "state": "AZ",
+   "practice": "all",
+   "records": 1839,
+   "website_read": 1839,
+   "quote_a_fact": 1839,
+   "counties_with_a_local_firm": 14,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "estate-planning",
+   "records": 484,
+   "website_read": 484,
+   "quote_a_fact": 484,
+   "counties_with_a_local_firm": 13,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "family-law",
+   "records": 356,
+   "website_read": 356,
+   "quote_a_fact": 356,
+   "counties_with_a_local_firm": 12,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "real-estate",
+   "records": 345,
+   "website_read": 345,
+   "quote_a_fact": 345,
+   "counties_with_a_local_firm": 12,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "criminal-defense",
+   "records": 380,
+   "website_read": 380,
+   "quote_a_fact": 380,
+   "counties_with_a_local_firm": 14,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "landlord-tenant",
+   "records": 62,
+   "website_read": 62,
+   "quote_a_fact": 62,
+   "counties_with_a_local_firm": 9,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "personal-injury",
+   "records": 567,
+   "website_read": 567,
+   "quote_a_fact": 567,
+   "counties_with_a_local_firm": 12,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "business-law",
+   "records": 546,
+   "website_read": 546,
+   "quote_a_fact": 546,
+   "counties_with_a_local_firm": 13,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "employment-law",
+   "records": 152,
+   "website_read": 152,
+   "quote_a_fact": 152,
+   "counties_with_a_local_firm": 9,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "bankruptcy",
+   "records": 114,
+   "website_read": 114,
+   "quote_a_fact": 114,
+   "counties_with_a_local_firm": 9,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "intellectual-property",
+   "records": 99,
+   "website_read": 99,
+   "quote_a_fact": 99,
+   "counties_with_a_local_firm": 6,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "workers-comp",
+   "records": 35,
+   "website_read": 35,
+   "quote_a_fact": 35,
+   "counties_with_a_local_firm": 8,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "consumer-law",
+   "records": 29,
+   "website_read": 29,
+   "quote_a_fact": 29,
+   "counties_with_a_local_firm": 2,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "tax-law",
+   "records": 57,
+   "website_read": 57,
+   "quote_a_fact": 57,
+   "counties_with_a_local_firm": 5,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "elder-law",
+   "records": 154,
+   "website_read": 154,
+   "quote_a_fact": 154,
+   "counties_with_a_local_firm": 12,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "immigration",
+   "records": 96,
+   "website_read": 96,
+   "quote_a_fact": 96,
+   "counties_with_a_local_firm": 5,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "disability",
+   "records": 29,
+   "website_read": 29,
+   "quote_a_fact": 29,
+   "counties_with_a_local_firm": 3,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "adoption",
+   "records": 107,
+   "website_read": 107,
+   "quote_a_fact": 107,
+   "counties_with_a_local_firm": 11,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "construction-law",
+   "records": 71,
+   "website_read": 71,
+   "quote_a_fact": 71,
+   "counties_with_a_local_firm": 3,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "veterans-benefits",
+   "records": 6,
+   "website_read": 6,
+   "quote_a_fact": 6,
+   "counties_with_a_local_firm": 4,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "medical-malpractice",
+   "records": 74,
+   "website_read": 74,
+   "quote_a_fact": 74,
+   "counties_with_a_local_firm": 5,
+   "counties": 15
+  },
+  {
+   "state": "AZ",
+   "practice": "insurance-claims",
+   "records": 61,
+   "website_read": 61,
+   "quote_a_fact": 61,
+   "counties_with_a_local_firm": 5,
+   "counties": 15
+  },
+  {
+   "state": "CA",
+   "practice": "all",
+   "records": 12587,
+   "website_read": 12544,
+   "quote_a_fact": 12537,
+   "counties_with_a_local_firm": 55,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "estate-planning",
+   "records": 1687,
+   "website_read": 1644,
+   "quote_a_fact": 1643,
+   "counties_with_a_local_firm": 49,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "family-law",
+   "records": 2093,
+   "website_read": 2093,
+   "quote_a_fact": 2093,
+   "counties_with_a_local_firm": 52,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "real-estate",
+   "records": 2447,
+   "website_read": 2447,
+   "quote_a_fact": 2447,
+   "counties_with_a_local_firm": 48,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "criminal-defense",
+   "records": 1652,
+   "website_read": 1652,
+   "quote_a_fact": 1652,
+   "counties_with_a_local_firm": 52,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "landlord-tenant",
+   "records": 798,
+   "website_read": 798,
+   "quote_a_fact": 798,
+   "counties_with_a_local_firm": 47,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "personal-injury",
+   "records": 3300,
+   "website_read": 3300,
+   "quote_a_fact": 3296,
+   "counties_with_a_local_firm": 49,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "business-law",
+   "records": 3845,
+   "website_read": 3845,
+   "quote_a_fact": 3845,
+   "counties_with_a_local_firm": 50,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "employment-law",
+   "records": 2189,
+   "website_read": 2189,
+   "quote_a_fact": 2189,
+   "counties_with_a_local_firm": 44,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "bankruptcy",
+   "records": 700,
+   "website_read": 700,
+   "quote_a_fact": 700,
+   "counties_with_a_local_firm": 40,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "intellectual-property",
+   "records": 956,
+   "website_read": 956,
+   "quote_a_fact": 956,
+   "counties_with_a_local_firm": 30,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "workers-comp",
+   "records": 574,
+   "website_read": 574,
+   "quote_a_fact": 572,
+   "counties_with_a_local_firm": 43,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "consumer-law",
+   "records": 302,
+   "website_read": 302,
+   "quote_a_fact": 302,
+   "counties_with_a_local_firm": 28,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "tax-law",
+   "records": 347,
+   "website_read": 347,
+   "quote_a_fact": 347,
+   "counties_with_a_local_firm": 30,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "elder-law",
+   "records": 867,
+   "website_read": 867,
+   "quote_a_fact": 867,
+   "counties_with_a_local_firm": 47,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "immigration",
+   "records": 905,
+   "website_read": 905,
+   "quote_a_fact": 905,
+   "counties_with_a_local_firm": 34,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "disability",
+   "records": 166,
+   "website_read": 166,
+   "quote_a_fact": 166,
+   "counties_with_a_local_firm": 37,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "adoption",
+   "records": 443,
+   "website_read": 443,
+   "quote_a_fact": 443,
+   "counties_with_a_local_firm": 43,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "construction-law",
+   "records": 523,
+   "website_read": 523,
+   "quote_a_fact": 523,
+   "counties_with_a_local_firm": 37,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "veterans-benefits",
+   "records": 22,
+   "website_read": 22,
+   "quote_a_fact": 22,
+   "counties_with_a_local_firm": 15,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "medical-malpractice",
+   "records": 258,
+   "website_read": 258,
+   "quote_a_fact": 258,
+   "counties_with_a_local_firm": 23,
+   "counties": 58
+  },
+  {
+   "state": "CA",
+   "practice": "insurance-claims",
+   "records": 345,
+   "website_read": 345,
+   "quote_a_fact": 345,
+   "counties_with_a_local_firm": 31,
+   "counties": 58
+  },
+  {
+   "state": "CO",
+   "practice": "all",
+   "records": 2066,
+   "website_read": 2066,
+   "quote_a_fact": 2066,
+   "counties_with_a_local_firm": 44,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "estate-planning",
+   "records": 627,
+   "website_read": 627,
+   "quote_a_fact": 627,
+   "counties_with_a_local_firm": 41,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "family-law",
+   "records": 522,
+   "website_read": 522,
+   "quote_a_fact": 522,
+   "counties_with_a_local_firm": 33,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "real-estate",
+   "records": 464,
+   "website_read": 464,
+   "quote_a_fact": 464,
+   "counties_with_a_local_firm": 42,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "criminal-defense",
+   "records": 487,
+   "website_read": 487,
+   "quote_a_fact": 487,
+   "counties_with_a_local_firm": 33,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "landlord-tenant",
+   "records": 104,
+   "website_read": 104,
+   "quote_a_fact": 104,
+   "counties_with_a_local_firm": 25,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "personal-injury",
+   "records": 449,
+   "website_read": 449,
+   "quote_a_fact": 449,
+   "counties_with_a_local_firm": 30,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "business-law",
+   "records": 749,
+   "website_read": 749,
+   "quote_a_fact": 749,
+   "counties_with_a_local_firm": 40,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "employment-law",
+   "records": 234,
+   "website_read": 234,
+   "quote_a_fact": 234,
+   "counties_with_a_local_firm": 25,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "bankruptcy",
+   "records": 114,
+   "website_read": 114,
+   "quote_a_fact": 114,
+   "counties_with_a_local_firm": 21,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "intellectual-property",
+   "records": 153,
+   "website_read": 153,
+   "quote_a_fact": 153,
+   "counties_with_a_local_firm": 17,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "workers-comp",
+   "records": 65,
+   "website_read": 65,
+   "quote_a_fact": 65,
+   "counties_with_a_local_firm": 16,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "consumer-law",
+   "records": 21,
+   "website_read": 21,
+   "quote_a_fact": 21,
+   "counties_with_a_local_firm": 4,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "tax-law",
+   "records": 70,
+   "website_read": 70,
+   "quote_a_fact": 70,
+   "counties_with_a_local_firm": 19,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "elder-law",
+   "records": 165,
+   "website_read": 165,
+   "quote_a_fact": 165,
+   "counties_with_a_local_firm": 26,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "immigration",
+   "records": 86,
+   "website_read": 86,
+   "quote_a_fact": 86,
+   "counties_with_a_local_firm": 13,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "disability",
+   "records": 29,
+   "website_read": 29,
+   "quote_a_fact": 29,
+   "counties_with_a_local_firm": 9,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "adoption",
+   "records": 175,
+   "website_read": 175,
+   "quote_a_fact": 175,
+   "counties_with_a_local_firm": 27,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "construction-law",
+   "records": 142,
+   "website_read": 142,
+   "quote_a_fact": 142,
+   "counties_with_a_local_firm": 26,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "veterans-benefits",
+   "records": 6,
+   "website_read": 6,
+   "quote_a_fact": 6,
+   "counties_with_a_local_firm": 4,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "medical-malpractice",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 10,
+   "counties": 64
+  },
+  {
+   "state": "CO",
+   "practice": "insurance-claims",
+   "records": 110,
+   "website_read": 110,
+   "quote_a_fact": 110,
+   "counties_with_a_local_firm": 19,
+   "counties": 64
+  },
+  {
+   "state": "CT",
+   "practice": "all",
+   "records": 1051,
+   "website_read": 1051,
+   "quote_a_fact": 1051,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "estate-planning",
+   "records": 537,
+   "website_read": 537,
+   "quote_a_fact": 537,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "family-law",
+   "records": 291,
+   "website_read": 291,
+   "quote_a_fact": 291,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "real-estate",
+   "records": 507,
+   "website_read": 507,
+   "quote_a_fact": 507,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "landlord-tenant",
+   "records": 176,
+   "website_read": 176,
+   "quote_a_fact": 176,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "business-law",
+   "records": 482,
+   "website_read": 482,
+   "quote_a_fact": 482,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "employment-law",
+   "records": 136,
+   "website_read": 136,
+   "quote_a_fact": 136,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "bankruptcy",
+   "records": 100,
+   "website_read": 100,
+   "quote_a_fact": 100,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "workers-comp",
+   "records": 125,
+   "website_read": 125,
+   "quote_a_fact": 125,
+   "counties_with_a_local_firm": 4,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "consumer-law",
+   "records": 8,
+   "website_read": 8,
+   "quote_a_fact": 8,
+   "counties_with_a_local_firm": 1,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "tax-law",
+   "records": 38,
+   "website_read": 38,
+   "quote_a_fact": 38,
+   "counties_with_a_local_firm": 2,
+   "counties": 4
+  },
+  {
+   "state": "CT",
+   "practice": "immigration",
+   "records": 53,
+   "website_read": 53,
+   "quote_a_fact": 53,
+   "counties_with_a_local_firm": 3,
+   "counties": 4
+  },
+  {
+   "state": "DE",
+   "practice": "all",
+   "records": 225,
+   "website_read": 225,
+   "quote_a_fact": 225,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "estate-planning",
+   "records": 80,
+   "website_read": 80,
+   "quote_a_fact": 80,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "family-law",
+   "records": 40,
+   "website_read": 40,
+   "quote_a_fact": 40,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "real-estate",
+   "records": 82,
+   "website_read": 82,
+   "quote_a_fact": 82,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "landlord-tenant",
+   "records": 21,
+   "website_read": 21,
+   "quote_a_fact": 21,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "business-law",
+   "records": 135,
+   "website_read": 135,
+   "quote_a_fact": 135,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "employment-law",
+   "records": 41,
+   "website_read": 41,
+   "quote_a_fact": 41,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "bankruptcy",
+   "records": 40,
+   "website_read": 40,
+   "quote_a_fact": 40,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "workers-comp",
+   "records": 26,
+   "website_read": 26,
+   "quote_a_fact": 26,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "consumer-law",
+   "records": 7,
+   "website_read": 7,
+   "quote_a_fact": 7,
+   "counties_with_a_local_firm": 3,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "tax-law",
+   "records": 8,
+   "website_read": 8,
+   "quote_a_fact": 8,
+   "counties_with_a_local_firm": 1,
+   "counties": 3
+  },
+  {
+   "state": "DE",
+   "practice": "immigration",
+   "records": 6,
+   "website_read": 6,
+   "quote_a_fact": 6,
+   "counties_with_a_local_firm": 2,
+   "counties": 3
+  },
+  {
+   "state": "FL",
+   "practice": "all",
+   "records": 8895,
+   "website_read": 8895,
+   "quote_a_fact": 8895,
+   "counties_with_a_local_firm": 61,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "estate-planning",
+   "records": 1950,
+   "website_read": 1950,
+   "quote_a_fact": 1950,
+   "counties_with_a_local_firm": 55,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "family-law",
+   "records": 1871,
+   "website_read": 1871,
+   "quote_a_fact": 1871,
+   "counties_with_a_local_firm": 53,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "real-estate",
+   "records": 2446,
+   "website_read": 2446,
+   "quote_a_fact": 2446,
+   "counties_with_a_local_firm": 52,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "criminal-defense",
+   "records": 1452,
+   "website_read": 1452,
+   "quote_a_fact": 1452,
+   "counties_with_a_local_firm": 51,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "landlord-tenant",
+   "records": 662,
+   "website_read": 662,
+   "quote_a_fact": 662,
+   "counties_with_a_local_firm": 41,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "personal-injury",
+   "records": 2546,
+   "website_read": 2546,
+   "quote_a_fact": 2546,
+   "counties_with_a_local_firm": 52,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "business-law",
+   "records": 2844,
+   "website_read": 2844,
+   "quote_a_fact": 2844,
+   "counties_with_a_local_firm": 49,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "employment-law",
+   "records": 655,
+   "website_read": 655,
+   "quote_a_fact": 655,
+   "counties_with_a_local_firm": 39,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "bankruptcy",
+   "records": 595,
+   "website_read": 595,
+   "quote_a_fact": 595,
+   "counties_with_a_local_firm": 40,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "intellectual-property",
+   "records": 428,
+   "website_read": 428,
+   "quote_a_fact": 428,
+   "counties_with_a_local_firm": 32,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "workers-comp",
+   "records": 339,
+   "website_read": 339,
+   "quote_a_fact": 339,
+   "counties_with_a_local_firm": 44,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "consumer-law",
+   "records": 183,
+   "website_read": 183,
+   "quote_a_fact": 183,
+   "counties_with_a_local_firm": 31,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "tax-law",
+   "records": 228,
+   "website_read": 228,
+   "quote_a_fact": 228,
+   "counties_with_a_local_firm": 35,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "elder-law",
+   "records": 548,
+   "website_read": 548,
+   "quote_a_fact": 548,
+   "counties_with_a_local_firm": 42,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "immigration",
+   "records": 694,
+   "website_read": 694,
+   "quote_a_fact": 694,
+   "counties_with_a_local_firm": 33,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "disability",
+   "records": 183,
+   "website_read": 183,
+   "quote_a_fact": 183,
+   "counties_with_a_local_firm": 41,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "construction-law",
+   "records": 401,
+   "website_read": 401,
+   "quote_a_fact": 401,
+   "counties_with_a_local_firm": 34,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "veterans-benefits",
+   "records": 66,
+   "website_read": 66,
+   "quote_a_fact": 66,
+   "counties_with_a_local_firm": 28,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "medical-malpractice",
+   "records": 360,
+   "website_read": 360,
+   "quote_a_fact": 360,
+   "counties_with_a_local_firm": 38,
+   "counties": 67
+  },
+  {
+   "state": "FL",
+   "practice": "insurance-claims",
+   "records": 432,
+   "website_read": 432,
+   "quote_a_fact": 432,
+   "counties_with_a_local_firm": 39,
+   "counties": 67
+  },
+  {
+   "state": "GA",
+   "practice": "all",
+   "records": 3703,
+   "website_read": 3703,
+   "quote_a_fact": 3703,
+   "counties_with_a_local_firm": 119,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "estate-planning",
+   "records": 986,
+   "website_read": 986,
+   "quote_a_fact": 986,
+   "counties_with_a_local_firm": 103,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "family-law",
+   "records": 826,
+   "website_read": 826,
+   "quote_a_fact": 826,
+   "counties_with_a_local_firm": 93,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "real-estate",
+   "records": 727,
+   "website_read": 727,
+   "quote_a_fact": 727,
+   "counties_with_a_local_firm": 87,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "criminal-defense",
+   "records": 851,
+   "website_read": 851,
+   "quote_a_fact": 851,
+   "counties_with_a_local_firm": 91,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "landlord-tenant",
+   "records": 127,
+   "website_read": 127,
+   "quote_a_fact": 127,
+   "counties_with_a_local_firm": 41,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "personal-injury",
+   "records": 1487,
+   "website_read": 1487,
+   "quote_a_fact": 1487,
+   "counties_with_a_local_firm": 101,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "business-law",
+   "records": 1109,
+   "website_read": 1109,
+   "quote_a_fact": 1109,
+   "counties_with_a_local_firm": 85,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "employment-law",
+   "records": 299,
+   "website_read": 299,
+   "quote_a_fact": 299,
+   "counties_with_a_local_firm": 39,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "bankruptcy",
+   "records": 212,
+   "website_read": 212,
+   "quote_a_fact": 212,
+   "counties_with_a_local_firm": 60,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "intellectual-property",
+   "records": 193,
+   "website_read": 193,
+   "quote_a_fact": 193,
+   "counties_with_a_local_firm": 22,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "workers-comp",
+   "records": 264,
+   "website_read": 264,
+   "quote_a_fact": 264,
+   "counties_with_a_local_firm": 58,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "consumer-law",
+   "records": 41,
+   "website_read": 41,
+   "quote_a_fact": 41,
+   "counties_with_a_local_firm": 19,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "tax-law",
+   "records": 83,
+   "website_read": 83,
+   "quote_a_fact": 83,
+   "counties_with_a_local_firm": 18,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "elder-law",
+   "records": 240,
+   "website_read": 240,
+   "quote_a_fact": 240,
+   "counties_with_a_local_firm": 64,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "immigration",
+   "records": 165,
+   "website_read": 165,
+   "quote_a_fact": 165,
+   "counties_with_a_local_firm": 28,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "disability",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 49,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "construction-law",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 31,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "veterans-benefits",
+   "records": 26,
+   "website_read": 26,
+   "quote_a_fact": 26,
+   "counties_with_a_local_firm": 16,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "medical-malpractice",
+   "records": 199,
+   "website_read": 199,
+   "quote_a_fact": 199,
+   "counties_with_a_local_firm": 41,
+   "counties": 159
+  },
+  {
+   "state": "GA",
+   "practice": "insurance-claims",
+   "records": 62,
+   "website_read": 62,
+   "quote_a_fact": 62,
+   "counties_with_a_local_firm": 24,
+   "counties": 159
+  },
+  {
+   "state": "ID",
+   "practice": "all",
+   "records": 360,
+   "website_read": 360,
+   "quote_a_fact": 360,
+   "counties_with_a_local_firm": 26,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "estate-planning",
+   "records": 201,
+   "website_read": 201,
+   "quote_a_fact": 201,
+   "counties_with_a_local_firm": 22,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "family-law",
+   "records": 134,
+   "website_read": 134,
+   "quote_a_fact": 134,
+   "counties_with_a_local_firm": 22,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "real-estate",
+   "records": 117,
+   "website_read": 117,
+   "quote_a_fact": 117,
+   "counties_with_a_local_firm": 21,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "landlord-tenant",
+   "records": 31,
+   "website_read": 31,
+   "quote_a_fact": 31,
+   "counties_with_a_local_firm": 12,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "business-law",
+   "records": 161,
+   "website_read": 161,
+   "quote_a_fact": 161,
+   "counties_with_a_local_firm": 21,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "employment-law",
+   "records": 52,
+   "website_read": 52,
+   "quote_a_fact": 52,
+   "counties_with_a_local_firm": 12,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "bankruptcy",
+   "records": 34,
+   "website_read": 34,
+   "quote_a_fact": 34,
+   "counties_with_a_local_firm": 12,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "workers-comp",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 13,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "consumer-law",
+   "records": 2,
+   "website_read": 2,
+   "quote_a_fact": 2,
+   "counties_with_a_local_firm": 5,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "tax-law",
+   "records": 13,
+   "website_read": 13,
+   "quote_a_fact": 13,
+   "counties_with_a_local_firm": 8,
+   "counties": 44
+  },
+  {
+   "state": "ID",
+   "practice": "immigration",
+   "records": 18,
+   "website_read": 18,
+   "quote_a_fact": 18,
+   "counties_with_a_local_firm": 6,
+   "counties": 44
+  },
+  {
+   "state": "IL",
+   "practice": "all",
+   "records": 4572,
+   "website_read": 4572,
+   "quote_a_fact": 4572,
+   "counties_with_a_local_firm": 91,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "estate-planning",
+   "records": 1523,
+   "website_read": 1523,
+   "quote_a_fact": 1523,
+   "counties_with_a_local_firm": 82,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "family-law",
+   "records": 1088,
+   "website_read": 1088,
+   "quote_a_fact": 1088,
+   "counties_with_a_local_firm": 73,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "real-estate",
+   "records": 1541,
+   "website_read": 1541,
+   "quote_a_fact": 1541,
+   "counties_with_a_local_firm": 73,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "criminal-defense",
+   "records": 811,
+   "website_read": 811,
+   "quote_a_fact": 811,
+   "counties_with_a_local_firm": 70,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "landlord-tenant",
+   "records": 369,
+   "website_read": 369,
+   "quote_a_fact": 369,
+   "counties_with_a_local_firm": 44,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "personal-injury",
+   "records": 1154,
+   "website_read": 1154,
+   "quote_a_fact": 1154,
+   "counties_with_a_local_firm": 70,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "business-law",
+   "records": 1735,
+   "website_read": 1735,
+   "quote_a_fact": 1735,
+   "counties_with_a_local_firm": 67,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "employment-law",
+   "records": 536,
+   "website_read": 536,
+   "quote_a_fact": 536,
+   "counties_with_a_local_firm": 31,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "bankruptcy",
+   "records": 297,
+   "website_read": 297,
+   "quote_a_fact": 297,
+   "counties_with_a_local_firm": 31,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "intellectual-property",
+   "records": 318,
+   "website_read": 318,
+   "quote_a_fact": 318,
+   "counties_with_a_local_firm": 21,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "workers-comp",
+   "records": 391,
+   "website_read": 391,
+   "quote_a_fact": 391,
+   "counties_with_a_local_firm": 48,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "consumer-law",
+   "records": 60,
+   "website_read": 60,
+   "quote_a_fact": 60,
+   "counties_with_a_local_firm": 12,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "tax-law",
+   "records": 139,
+   "website_read": 139,
+   "quote_a_fact": 139,
+   "counties_with_a_local_firm": 14,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "elder-law",
+   "records": 240,
+   "website_read": 240,
+   "quote_a_fact": 240,
+   "counties_with_a_local_firm": 43,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "immigration",
+   "records": 224,
+   "website_read": 224,
+   "quote_a_fact": 224,
+   "counties_with_a_local_firm": 13,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "disability",
+   "records": 90,
+   "website_read": 90,
+   "quote_a_fact": 90,
+   "counties_with_a_local_firm": 26,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "adoption",
+   "records": 416,
+   "website_read": 416,
+   "quote_a_fact": 416,
+   "counties_with_a_local_firm": 64,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "construction-law",
+   "records": 173,
+   "website_read": 173,
+   "quote_a_fact": 173,
+   "counties_with_a_local_firm": 15,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "veterans-benefits",
+   "records": 12,
+   "website_read": 12,
+   "quote_a_fact": 12,
+   "counties_with_a_local_firm": 9,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "medical-malpractice",
+   "records": 317,
+   "website_read": 317,
+   "quote_a_fact": 317,
+   "counties_with_a_local_firm": 35,
+   "counties": 102
+  },
+  {
+   "state": "IL",
+   "practice": "insurance-claims",
+   "records": 56,
+   "website_read": 56,
+   "quote_a_fact": 56,
+   "counties_with_a_local_firm": 15,
+   "counties": 102
+  },
+  {
+   "state": "IA",
+   "practice": "all",
+   "records": 489,
+   "website_read": 489,
+   "quote_a_fact": 489,
+   "counties_with_a_local_firm": 84,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "estate-planning",
+   "records": 296,
+   "website_read": 296,
+   "quote_a_fact": 296,
+   "counties_with_a_local_firm": 84,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "family-law",
+   "records": 189,
+   "website_read": 189,
+   "quote_a_fact": 189,
+   "counties_with_a_local_firm": 54,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "real-estate",
+   "records": 158,
+   "website_read": 158,
+   "quote_a_fact": 158,
+   "counties_with_a_local_firm": 63,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "landlord-tenant",
+   "records": 25,
+   "website_read": 25,
+   "quote_a_fact": 25,
+   "counties_with_a_local_firm": 14,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "business-law",
+   "records": 184,
+   "website_read": 184,
+   "quote_a_fact": 184,
+   "counties_with_a_local_firm": 63,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "employment-law",
+   "records": 58,
+   "website_read": 58,
+   "quote_a_fact": 58,
+   "counties_with_a_local_firm": 20,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "bankruptcy",
+   "records": 50,
+   "website_read": 50,
+   "quote_a_fact": 50,
+   "counties_with_a_local_firm": 25,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "workers-comp",
+   "records": 71,
+   "website_read": 71,
+   "quote_a_fact": 71,
+   "counties_with_a_local_firm": 24,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "consumer-law",
+   "records": 9,
+   "website_read": 9,
+   "quote_a_fact": 9,
+   "counties_with_a_local_firm": 7,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "tax-law",
+   "records": 26,
+   "website_read": 26,
+   "quote_a_fact": 26,
+   "counties_with_a_local_firm": 24,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "immigration",
+   "records": 17,
+   "website_read": 17,
+   "quote_a_fact": 17,
+   "counties_with_a_local_firm": 7,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "construction-law",
+   "records": 14,
+   "website_read": 14,
+   "quote_a_fact": 14,
+   "counties_with_a_local_firm": 9,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "veterans-benefits",
+   "records": 2,
+   "website_read": 2,
+   "quote_a_fact": 2,
+   "counties_with_a_local_firm": 6,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "medical-malpractice",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 10,
+   "counties": 99
+  },
+  {
+   "state": "IA",
+   "practice": "insurance-claims",
+   "records": 8,
+   "website_read": 8,
+   "quote_a_fact": 8,
+   "counties_with_a_local_firm": 4,
+   "counties": 99
+  },
+  {
+   "state": "KS",
+   "practice": "all",
+   "records": 455,
+   "website_read": 455,
+   "quote_a_fact": 454,
+   "counties_with_a_local_firm": 63,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "estate-planning",
+   "records": 239,
+   "website_read": 239,
+   "quote_a_fact": 239,
+   "counties_with_a_local_firm": 56,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "family-law",
+   "records": 187,
+   "website_read": 187,
+   "quote_a_fact": 187,
+   "counties_with_a_local_firm": 44,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "real-estate",
+   "records": 114,
+   "website_read": 114,
+   "quote_a_fact": 114,
+   "counties_with_a_local_firm": 35,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "landlord-tenant",
+   "records": 33,
+   "website_read": 33,
+   "quote_a_fact": 33,
+   "counties_with_a_local_firm": 15,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "business-law",
+   "records": 196,
+   "website_read": 196,
+   "quote_a_fact": 196,
+   "counties_with_a_local_firm": 42,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "employment-law",
+   "records": 59,
+   "website_read": 59,
+   "quote_a_fact": 59,
+   "counties_with_a_local_firm": 14,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "bankruptcy",
+   "records": 31,
+   "website_read": 31,
+   "quote_a_fact": 31,
+   "counties_with_a_local_firm": 10,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "workers-comp",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 13,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "consumer-law",
+   "records": 9,
+   "website_read": 9,
+   "quote_a_fact": 8,
+   "counties_with_a_local_firm": 4,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "tax-law",
+   "records": 16,
+   "website_read": 16,
+   "quote_a_fact": 16,
+   "counties_with_a_local_firm": 8,
+   "counties": 105
+  },
+  {
+   "state": "KS",
+   "practice": "immigration",
+   "records": 14,
+   "website_read": 14,
+   "quote_a_fact": 14,
+   "counties_with_a_local_firm": 5,
+   "counties": 105
+  },
+  {
+   "state": "KY",
+   "practice": "all",
+   "records": 734,
+   "website_read": 734,
+   "quote_a_fact": 734,
+   "counties_with_a_local_firm": 82,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "estate-planning",
+   "records": 349,
+   "website_read": 349,
+   "quote_a_fact": 349,
+   "counties_with_a_local_firm": 65,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "family-law",
+   "records": 304,
+   "website_read": 304,
+   "quote_a_fact": 304,
+   "counties_with_a_local_firm": 67,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "real-estate",
+   "records": 183,
+   "website_read": 183,
+   "quote_a_fact": 183,
+   "counties_with_a_local_firm": 58,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "landlord-tenant",
+   "records": 33,
+   "website_read": 33,
+   "quote_a_fact": 33,
+   "counties_with_a_local_firm": 19,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "business-law",
+   "records": 234,
+   "website_read": 234,
+   "quote_a_fact": 234,
+   "counties_with_a_local_firm": 48,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "employment-law",
+   "records": 105,
+   "website_read": 105,
+   "quote_a_fact": 105,
+   "counties_with_a_local_firm": 29,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "bankruptcy",
+   "records": 76,
+   "website_read": 76,
+   "quote_a_fact": 76,
+   "counties_with_a_local_firm": 39,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "workers-comp",
+   "records": 83,
+   "website_read": 83,
+   "quote_a_fact": 83,
+   "counties_with_a_local_firm": 38,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "consumer-law",
+   "records": 17,
+   "website_read": 17,
+   "quote_a_fact": 17,
+   "counties_with_a_local_firm": 7,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "tax-law",
+   "records": 11,
+   "website_read": 11,
+   "quote_a_fact": 11,
+   "counties_with_a_local_firm": 6,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "immigration",
+   "records": 22,
+   "website_read": 22,
+   "quote_a_fact": 22,
+   "counties_with_a_local_firm": 9,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "construction-law",
+   "records": 18,
+   "website_read": 18,
+   "quote_a_fact": 18,
+   "counties_with_a_local_firm": 7,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "veterans-benefits",
+   "records": 6,
+   "website_read": 6,
+   "quote_a_fact": 6,
+   "counties_with_a_local_firm": 8,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "medical-malpractice",
+   "records": 62,
+   "website_read": 62,
+   "quote_a_fact": 62,
+   "counties_with_a_local_firm": 19,
+   "counties": 120
+  },
+  {
+   "state": "KY",
+   "practice": "insurance-claims",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 25,
+   "counties": 120
+  },
+  {
+   "state": "ME",
+   "practice": "all",
+   "records": 240,
+   "website_read": 240,
+   "quote_a_fact": 240,
+   "counties_with_a_local_firm": 16,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "estate-planning",
+   "records": 135,
+   "website_read": 135,
+   "quote_a_fact": 135,
+   "counties_with_a_local_firm": 15,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "family-law",
+   "records": 112,
+   "website_read": 112,
+   "quote_a_fact": 112,
+   "counties_with_a_local_firm": 12,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "real-estate",
+   "records": 97,
+   "website_read": 97,
+   "quote_a_fact": 97,
+   "counties_with_a_local_firm": 14,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "landlord-tenant",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 11,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "business-law",
+   "records": 93,
+   "website_read": 93,
+   "quote_a_fact": 93,
+   "counties_with_a_local_firm": 15,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "employment-law",
+   "records": 25,
+   "website_read": 25,
+   "quote_a_fact": 25,
+   "counties_with_a_local_firm": 7,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "bankruptcy",
+   "records": 17,
+   "website_read": 17,
+   "quote_a_fact": 17,
+   "counties_with_a_local_firm": 6,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "workers-comp",
+   "records": 13,
+   "website_read": 13,
+   "quote_a_fact": 13,
+   "counties_with_a_local_firm": 8,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "consumer-law",
+   "records": 5,
+   "website_read": 5,
+   "quote_a_fact": 5,
+   "counties_with_a_local_firm": 1,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "tax-law",
+   "records": 8,
+   "website_read": 8,
+   "quote_a_fact": 8,
+   "counties_with_a_local_firm": 6,
+   "counties": 16
+  },
+  {
+   "state": "ME",
+   "practice": "immigration",
+   "records": 7,
+   "website_read": 7,
+   "quote_a_fact": 7,
+   "counties_with_a_local_firm": 3,
+   "counties": 16
+  },
+  {
+   "state": "MD",
+   "practice": "all",
+   "records": 1926,
+   "website_read": 1926,
+   "quote_a_fact": 1926,
+   "counties_with_a_local_firm": 23,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "estate-planning",
+   "records": 628,
+   "website_read": 628,
+   "quote_a_fact": 628,
+   "counties_with_a_local_firm": 23,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "family-law",
+   "records": 583,
+   "website_read": 583,
+   "quote_a_fact": 583,
+   "counties_with_a_local_firm": 23,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "real-estate",
+   "records": 421,
+   "website_read": 421,
+   "quote_a_fact": 421,
+   "counties_with_a_local_firm": 23,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "criminal-defense",
+   "records": 503,
+   "website_read": 503,
+   "quote_a_fact": 503,
+   "counties_with_a_local_firm": 22,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "landlord-tenant",
+   "records": 86,
+   "website_read": 86,
+   "quote_a_fact": 86,
+   "counties_with_a_local_firm": 20,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "personal-injury",
+   "records": 655,
+   "website_read": 655,
+   "quote_a_fact": 655,
+   "counties_with_a_local_firm": 22,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "business-law",
+   "records": 662,
+   "website_read": 662,
+   "quote_a_fact": 662,
+   "counties_with_a_local_firm": 23,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "employment-law",
+   "records": 197,
+   "website_read": 197,
+   "quote_a_fact": 197,
+   "counties_with_a_local_firm": 18,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "bankruptcy",
+   "records": 162,
+   "website_read": 162,
+   "quote_a_fact": 162,
+   "counties_with_a_local_firm": 20,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "intellectual-property",
+   "records": 89,
+   "website_read": 89,
+   "quote_a_fact": 89,
+   "counties_with_a_local_firm": 9,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "workers-comp",
+   "records": 158,
+   "website_read": 158,
+   "quote_a_fact": 158,
+   "counties_with_a_local_firm": 19,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "consumer-law",
+   "records": 31,
+   "website_read": 31,
+   "quote_a_fact": 31,
+   "counties_with_a_local_firm": 9,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "tax-law",
+   "records": 67,
+   "website_read": 67,
+   "quote_a_fact": 67,
+   "counties_with_a_local_firm": 14,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "elder-law",
+   "records": 109,
+   "website_read": 109,
+   "quote_a_fact": 109,
+   "counties_with_a_local_firm": 19,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "immigration",
+   "records": 139,
+   "website_read": 139,
+   "quote_a_fact": 139,
+   "counties_with_a_local_firm": 14,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "disability",
+   "records": 46,
+   "website_read": 46,
+   "quote_a_fact": 46,
+   "counties_with_a_local_firm": 15,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "adoption",
+   "records": 188,
+   "website_read": 188,
+   "quote_a_fact": 188,
+   "counties_with_a_local_firm": 22,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "construction-law",
+   "records": 66,
+   "website_read": 66,
+   "quote_a_fact": 66,
+   "counties_with_a_local_firm": 14,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "veterans-benefits",
+   "records": 6,
+   "website_read": 6,
+   "quote_a_fact": 6,
+   "counties_with_a_local_firm": 5,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "medical-malpractice",
+   "records": 157,
+   "website_read": 157,
+   "quote_a_fact": 157,
+   "counties_with_a_local_firm": 17,
+   "counties": 24
+  },
+  {
+   "state": "MD",
+   "practice": "insurance-claims",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 9,
+   "counties": 24
+  },
+  {
+   "state": "MA",
+   "practice": "all",
+   "records": 2956,
+   "website_read": 2956,
+   "quote_a_fact": 2956,
+   "counties_with_a_local_firm": 14,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "estate-planning",
+   "records": 1152,
+   "website_read": 1152,
+   "quote_a_fact": 1152,
+   "counties_with_a_local_firm": 14,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "family-law",
+   "records": 729,
+   "website_read": 729,
+   "quote_a_fact": 729,
+   "counties_with_a_local_firm": 13,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "real-estate",
+   "records": 1053,
+   "website_read": 1053,
+   "quote_a_fact": 1053,
+   "counties_with_a_local_firm": 14,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "criminal-defense",
+   "records": 474,
+   "website_read": 474,
+   "quote_a_fact": 474,
+   "counties_with_a_local_firm": 13,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "landlord-tenant",
+   "records": 228,
+   "website_read": 228,
+   "quote_a_fact": 228,
+   "counties_with_a_local_firm": 13,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "personal-injury",
+   "records": 679,
+   "website_read": 679,
+   "quote_a_fact": 679,
+   "counties_with_a_local_firm": 13,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "business-law",
+   "records": 1096,
+   "website_read": 1096,
+   "quote_a_fact": 1096,
+   "counties_with_a_local_firm": 14,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "employment-law",
+   "records": 388,
+   "website_read": 388,
+   "quote_a_fact": 388,
+   "counties_with_a_local_firm": 12,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "bankruptcy",
+   "records": 168,
+   "website_read": 168,
+   "quote_a_fact": 168,
+   "counties_with_a_local_firm": 12,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "intellectual-property",
+   "records": 165,
+   "website_read": 165,
+   "quote_a_fact": 165,
+   "counties_with_a_local_firm": 10,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "workers-comp",
+   "records": 137,
+   "website_read": 137,
+   "quote_a_fact": 137,
+   "counties_with_a_local_firm": 12,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "consumer-law",
+   "records": 46,
+   "website_read": 46,
+   "quote_a_fact": 46,
+   "counties_with_a_local_firm": 9,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "tax-law",
+   "records": 73,
+   "website_read": 73,
+   "quote_a_fact": 73,
+   "counties_with_a_local_firm": 11,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "elder-law",
+   "records": 321,
+   "website_read": 321,
+   "quote_a_fact": 321,
+   "counties_with_a_local_firm": 13,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "immigration",
+   "records": 176,
+   "website_read": 176,
+   "quote_a_fact": 176,
+   "counties_with_a_local_firm": 10,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "disability",
+   "records": 99,
+   "website_read": 99,
+   "quote_a_fact": 99,
+   "counties_with_a_local_firm": 12,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "adoption",
+   "records": 158,
+   "website_read": 158,
+   "quote_a_fact": 158,
+   "counties_with_a_local_firm": 13,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "construction-law",
+   "records": 74,
+   "website_read": 74,
+   "quote_a_fact": 74,
+   "counties_with_a_local_firm": 12,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "veterans-benefits",
+   "records": 3,
+   "website_read": 3,
+   "quote_a_fact": 3,
+   "counties_with_a_local_firm": 2,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "medical-malpractice",
+   "records": 90,
+   "website_read": 90,
+   "quote_a_fact": 90,
+   "counties_with_a_local_firm": 12,
+   "counties": 14
+  },
+  {
+   "state": "MA",
+   "practice": "insurance-claims",
+   "records": 50,
+   "website_read": 50,
+   "quote_a_fact": 50,
+   "counties_with_a_local_firm": 10,
+   "counties": 14
+  },
+  {
+   "state": "MI",
+   "practice": "all",
+   "records": 2575,
+   "website_read": 2575,
+   "quote_a_fact": 2575,
+   "counties_with_a_local_firm": 71,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "estate-planning",
+   "records": 1079,
+   "website_read": 1079,
+   "quote_a_fact": 1079,
+   "counties_with_a_local_firm": 70,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "family-law",
+   "records": 853,
+   "website_read": 853,
+   "quote_a_fact": 853,
+   "counties_with_a_local_firm": 64,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "real-estate",
+   "records": 729,
+   "website_read": 729,
+   "quote_a_fact": 729,
+   "counties_with_a_local_firm": 63,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "criminal-defense",
+   "records": 650,
+   "website_read": 650,
+   "quote_a_fact": 650,
+   "counties_with_a_local_firm": 58,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "landlord-tenant",
+   "records": 149,
+   "website_read": 149,
+   "quote_a_fact": 149,
+   "counties_with_a_local_firm": 36,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "personal-injury",
+   "records": 555,
+   "website_read": 555,
+   "quote_a_fact": 555,
+   "counties_with_a_local_firm": 51,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "business-law",
+   "records": 931,
+   "website_read": 931,
+   "quote_a_fact": 931,
+   "counties_with_a_local_firm": 59,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "employment-law",
+   "records": 259,
+   "website_read": 259,
+   "quote_a_fact": 259,
+   "counties_with_a_local_firm": 31,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "bankruptcy",
+   "records": 232,
+   "website_read": 232,
+   "quote_a_fact": 232,
+   "counties_with_a_local_firm": 43,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "intellectual-property",
+   "records": 112,
+   "website_read": 112,
+   "quote_a_fact": 112,
+   "counties_with_a_local_firm": 12,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "workers-comp",
+   "records": 70,
+   "website_read": 70,
+   "quote_a_fact": 70,
+   "counties_with_a_local_firm": 24,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "consumer-law",
+   "records": 39,
+   "website_read": 39,
+   "quote_a_fact": 39,
+   "counties_with_a_local_firm": 10,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "tax-law",
+   "records": 80,
+   "website_read": 80,
+   "quote_a_fact": 80,
+   "counties_with_a_local_firm": 21,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "elder-law",
+   "records": 395,
+   "website_read": 395,
+   "quote_a_fact": 395,
+   "counties_with_a_local_firm": 57,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "immigration",
+   "records": 85,
+   "website_read": 85,
+   "quote_a_fact": 85,
+   "counties_with_a_local_firm": 14,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "disability",
+   "records": 114,
+   "website_read": 114,
+   "quote_a_fact": 114,
+   "counties_with_a_local_firm": 32,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "adoption",
+   "records": 218,
+   "website_read": 218,
+   "quote_a_fact": 218,
+   "counties_with_a_local_firm": 53,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "construction-law",
+   "records": 88,
+   "website_read": 88,
+   "quote_a_fact": 88,
+   "counties_with_a_local_firm": 18,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "veterans-benefits",
+   "records": 23,
+   "website_read": 23,
+   "quote_a_fact": 23,
+   "counties_with_a_local_firm": 11,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "medical-malpractice",
+   "records": 82,
+   "website_read": 82,
+   "quote_a_fact": 82,
+   "counties_with_a_local_firm": 19,
+   "counties": 83
+  },
+  {
+   "state": "MI",
+   "practice": "insurance-claims",
+   "records": 43,
+   "website_read": 43,
+   "quote_a_fact": 43,
+   "counties_with_a_local_firm": 15,
+   "counties": 83
+  },
+  {
+   "state": "MN",
+   "practice": "all",
+   "records": 1436,
+   "website_read": 1436,
+   "quote_a_fact": 1436,
+   "counties_with_a_local_firm": 77,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "estate-planning",
+   "records": 569,
+   "website_read": 569,
+   "quote_a_fact": 569,
+   "counties_with_a_local_firm": 71,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "family-law",
+   "records": 426,
+   "website_read": 426,
+   "quote_a_fact": 426,
+   "counties_with_a_local_firm": 60,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "real-estate",
+   "records": 336,
+   "website_read": 336,
+   "quote_a_fact": 336,
+   "counties_with_a_local_firm": 64,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "criminal-defense",
+   "records": 282,
+   "website_read": 282,
+   "quote_a_fact": 282,
+   "counties_with_a_local_firm": 42,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "landlord-tenant",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 34,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "personal-injury",
+   "records": 277,
+   "website_read": 277,
+   "quote_a_fact": 277,
+   "counties_with_a_local_firm": 47,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "business-law",
+   "records": 525,
+   "website_read": 525,
+   "quote_a_fact": 525,
+   "counties_with_a_local_firm": 65,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "employment-law",
+   "records": 187,
+   "website_read": 187,
+   "quote_a_fact": 187,
+   "counties_with_a_local_firm": 28,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "bankruptcy",
+   "records": 68,
+   "website_read": 68,
+   "quote_a_fact": 68,
+   "counties_with_a_local_firm": 23,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "intellectual-property",
+   "records": 96,
+   "website_read": 96,
+   "quote_a_fact": 96,
+   "counties_with_a_local_firm": 16,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "workers-comp",
+   "records": 75,
+   "website_read": 75,
+   "quote_a_fact": 75,
+   "counties_with_a_local_firm": 22,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "consumer-law",
+   "records": 19,
+   "website_read": 19,
+   "quote_a_fact": 19,
+   "counties_with_a_local_firm": 8,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "tax-law",
+   "records": 34,
+   "website_read": 34,
+   "quote_a_fact": 34,
+   "counties_with_a_local_firm": 10,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "elder-law",
+   "records": 161,
+   "website_read": 161,
+   "quote_a_fact": 161,
+   "counties_with_a_local_firm": 49,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "immigration",
+   "records": 83,
+   "website_read": 83,
+   "quote_a_fact": 83,
+   "counties_with_a_local_firm": 10,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "disability",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 18,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "adoption",
+   "records": 151,
+   "website_read": 151,
+   "quote_a_fact": 151,
+   "counties_with_a_local_firm": 48,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "construction-law",
+   "records": 64,
+   "website_read": 64,
+   "quote_a_fact": 64,
+   "counties_with_a_local_firm": 19,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "veterans-benefits",
+   "records": 1,
+   "website_read": 1,
+   "quote_a_fact": 1,
+   "counties_with_a_local_firm": 1,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "medical-malpractice",
+   "records": 35,
+   "website_read": 35,
+   "quote_a_fact": 35,
+   "counties_with_a_local_firm": 11,
+   "counties": 87
+  },
+  {
+   "state": "MN",
+   "practice": "insurance-claims",
+   "records": 17,
+   "website_read": 17,
+   "quote_a_fact": 17,
+   "counties_with_a_local_firm": 5,
+   "counties": 87
+  },
+  {
+   "state": "MS",
+   "practice": "all",
+   "records": 471,
+   "website_read": 471,
+   "quote_a_fact": 471,
+   "counties_with_a_local_firm": 52,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "estate-planning",
+   "records": 218,
+   "website_read": 218,
+   "quote_a_fact": 218,
+   "counties_with_a_local_firm": 46,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "family-law",
+   "records": 191,
+   "website_read": 191,
+   "quote_a_fact": 191,
+   "counties_with_a_local_firm": 45,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "real-estate",
+   "records": 144,
+   "website_read": 144,
+   "quote_a_fact": 144,
+   "counties_with_a_local_firm": 37,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "landlord-tenant",
+   "records": 16,
+   "website_read": 16,
+   "quote_a_fact": 16,
+   "counties_with_a_local_firm": 10,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "business-law",
+   "records": 185,
+   "website_read": 185,
+   "quote_a_fact": 185,
+   "counties_with_a_local_firm": 37,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "employment-law",
+   "records": 56,
+   "website_read": 56,
+   "quote_a_fact": 56,
+   "counties_with_a_local_firm": 17,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "bankruptcy",
+   "records": 62,
+   "website_read": 62,
+   "quote_a_fact": 62,
+   "counties_with_a_local_firm": 23,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "workers-comp",
+   "records": 66,
+   "website_read": 66,
+   "quote_a_fact": 66,
+   "counties_with_a_local_firm": 22,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "consumer-law",
+   "records": 20,
+   "website_read": 20,
+   "quote_a_fact": 20,
+   "counties_with_a_local_firm": 10,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "tax-law",
+   "records": 12,
+   "website_read": 12,
+   "quote_a_fact": 12,
+   "counties_with_a_local_firm": 10,
+   "counties": 82
+  },
+  {
+   "state": "MS",
+   "practice": "immigration",
+   "records": 22,
+   "website_read": 22,
+   "quote_a_fact": 22,
+   "counties_with_a_local_firm": 11,
+   "counties": 82
+  },
+  {
+   "state": "MO",
+   "practice": "all",
+   "records": 1865,
+   "website_read": 1865,
+   "quote_a_fact": 1865,
+   "counties_with_a_local_firm": 87,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "estate-planning",
+   "records": 593,
+   "website_read": 593,
+   "quote_a_fact": 593,
+   "counties_with_a_local_firm": 77,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "family-law",
+   "records": 510,
+   "website_read": 510,
+   "quote_a_fact": 510,
+   "counties_with_a_local_firm": 68,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "real-estate",
+   "records": 351,
+   "website_read": 351,
+   "quote_a_fact": 351,
+   "counties_with_a_local_firm": 62,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "criminal-defense",
+   "records": 492,
+   "website_read": 492,
+   "quote_a_fact": 492,
+   "counties_with_a_local_firm": 70,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "landlord-tenant",
+   "records": 67,
+   "website_read": 67,
+   "quote_a_fact": 67,
+   "counties_with_a_local_firm": 25,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "personal-injury",
+   "records": 732,
+   "website_read": 732,
+   "quote_a_fact": 732,
+   "counties_with_a_local_firm": 69,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "business-law",
+   "records": 515,
+   "website_read": 515,
+   "quote_a_fact": 515,
+   "counties_with_a_local_firm": 54,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "employment-law",
+   "records": 209,
+   "website_read": 209,
+   "quote_a_fact": 209,
+   "counties_with_a_local_firm": 26,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "bankruptcy",
+   "records": 117,
+   "website_read": 117,
+   "quote_a_fact": 117,
+   "counties_with_a_local_firm": 26,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "intellectual-property",
+   "records": 61,
+   "website_read": 61,
+   "quote_a_fact": 61,
+   "counties_with_a_local_firm": 9,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "workers-comp",
+   "records": 219,
+   "website_read": 219,
+   "quote_a_fact": 219,
+   "counties_with_a_local_firm": 40,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "consumer-law",
+   "records": 51,
+   "website_read": 51,
+   "quote_a_fact": 51,
+   "counties_with_a_local_firm": 13,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "tax-law",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 7,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "elder-law",
+   "records": 178,
+   "website_read": 178,
+   "quote_a_fact": 178,
+   "counties_with_a_local_firm": 46,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "immigration",
+   "records": 40,
+   "website_read": 40,
+   "quote_a_fact": 40,
+   "counties_with_a_local_firm": 10,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "disability",
+   "records": 56,
+   "website_read": 56,
+   "quote_a_fact": 56,
+   "counties_with_a_local_firm": 23,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "adoption",
+   "records": 259,
+   "website_read": 259,
+   "quote_a_fact": 259,
+   "counties_with_a_local_firm": 60,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "construction-law",
+   "records": 37,
+   "website_read": 37,
+   "quote_a_fact": 37,
+   "counties_with_a_local_firm": 10,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "veterans-benefits",
+   "records": 14,
+   "website_read": 14,
+   "quote_a_fact": 14,
+   "counties_with_a_local_firm": 7,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "medical-malpractice",
+   "records": 110,
+   "website_read": 110,
+   "quote_a_fact": 110,
+   "counties_with_a_local_firm": 26,
+   "counties": 115
+  },
+  {
+   "state": "MO",
+   "practice": "insurance-claims",
+   "records": 51,
+   "website_read": 51,
+   "quote_a_fact": 51,
+   "counties_with_a_local_firm": 13,
+   "counties": 115
+  },
+  {
+   "state": "NE",
+   "practice": "all",
+   "records": 330,
+   "website_read": 330,
+   "quote_a_fact": 329,
+   "counties_with_a_local_firm": 50,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "estate-planning",
+   "records": 204,
+   "website_read": 204,
+   "quote_a_fact": 204,
+   "counties_with_a_local_firm": 50,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "family-law",
+   "records": 143,
+   "website_read": 143,
+   "quote_a_fact": 143,
+   "counties_with_a_local_firm": 43,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "real-estate",
+   "records": 102,
+   "website_read": 102,
+   "quote_a_fact": 101,
+   "counties_with_a_local_firm": 40,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "landlord-tenant",
+   "records": 32,
+   "website_read": 32,
+   "quote_a_fact": 32,
+   "counties_with_a_local_firm": 20,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "business-law",
+   "records": 152,
+   "website_read": 152,
+   "quote_a_fact": 152,
+   "counties_with_a_local_firm": 40,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "employment-law",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 9,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "bankruptcy",
+   "records": 27,
+   "website_read": 27,
+   "quote_a_fact": 27,
+   "counties_with_a_local_firm": 12,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "workers-comp",
+   "records": 39,
+   "website_read": 39,
+   "quote_a_fact": 39,
+   "counties_with_a_local_firm": 11,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "consumer-law",
+   "records": 5,
+   "website_read": 5,
+   "quote_a_fact": 5,
+   "counties_with_a_local_firm": 4,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "tax-law",
+   "records": 12,
+   "website_read": 12,
+   "quote_a_fact": 12,
+   "counties_with_a_local_firm": 6,
+   "counties": 93
+  },
+  {
+   "state": "NE",
+   "practice": "immigration",
+   "records": 13,
+   "website_read": 13,
+   "quote_a_fact": 13,
+   "counties_with_a_local_firm": 4,
+   "counties": 93
+  },
+  {
+   "state": "NH",
+   "practice": "all",
+   "records": 269,
+   "website_read": 269,
+   "quote_a_fact": 269,
+   "counties_with_a_local_firm": 10,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "estate-planning",
+   "records": 143,
+   "website_read": 143,
+   "quote_a_fact": 143,
+   "counties_with_a_local_firm": 10,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "family-law",
+   "records": 96,
+   "website_read": 96,
+   "quote_a_fact": 96,
+   "counties_with_a_local_firm": 10,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "real-estate",
+   "records": 107,
+   "website_read": 107,
+   "quote_a_fact": 107,
+   "counties_with_a_local_firm": 10,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "landlord-tenant",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 9,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "business-law",
+   "records": 118,
+   "website_read": 118,
+   "quote_a_fact": 118,
+   "counties_with_a_local_firm": 10,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "employment-law",
+   "records": 38,
+   "website_read": 38,
+   "quote_a_fact": 38,
+   "counties_with_a_local_firm": 8,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "bankruptcy",
+   "records": 29,
+   "website_read": 29,
+   "quote_a_fact": 29,
+   "counties_with_a_local_firm": 6,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "workers-comp",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 9,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "consumer-law",
+   "records": 3,
+   "website_read": 3,
+   "quote_a_fact": 3,
+   "counties_with_a_local_firm": 2,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "tax-law",
+   "records": 5,
+   "website_read": 5,
+   "quote_a_fact": 5,
+   "counties_with_a_local_firm": 3,
+   "counties": 10
+  },
+  {
+   "state": "NH",
+   "practice": "immigration",
+   "records": 4,
+   "website_read": 4,
+   "quote_a_fact": 4,
+   "counties_with_a_local_firm": 2,
+   "counties": 10
+  },
+  {
+   "state": "NM",
+   "practice": "all",
+   "records": 283,
+   "website_read": 283,
+   "quote_a_fact": 282,
+   "counties_with_a_local_firm": 17,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "estate-planning",
+   "records": 121,
+   "website_read": 121,
+   "quote_a_fact": 121,
+   "counties_with_a_local_firm": 16,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "family-law",
+   "records": 89,
+   "website_read": 89,
+   "quote_a_fact": 89,
+   "counties_with_a_local_firm": 12,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "real-estate",
+   "records": 69,
+   "website_read": 69,
+   "quote_a_fact": 69,
+   "counties_with_a_local_firm": 11,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "landlord-tenant",
+   "records": 6,
+   "website_read": 6,
+   "quote_a_fact": 6,
+   "counties_with_a_local_firm": 2,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "business-law",
+   "records": 132,
+   "website_read": 132,
+   "quote_a_fact": 132,
+   "counties_with_a_local_firm": 14,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "employment-law",
+   "records": 52,
+   "website_read": 52,
+   "quote_a_fact": 52,
+   "counties_with_a_local_firm": 8,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "bankruptcy",
+   "records": 20,
+   "website_read": 20,
+   "quote_a_fact": 20,
+   "counties_with_a_local_firm": 9,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "workers-comp",
+   "records": 23,
+   "website_read": 23,
+   "quote_a_fact": 23,
+   "counties_with_a_local_firm": 8,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "consumer-law",
+   "records": 4,
+   "website_read": 4,
+   "quote_a_fact": 4,
+   "counties_with_a_local_firm": 1,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "tax-law",
+   "records": 8,
+   "website_read": 8,
+   "quote_a_fact": 8,
+   "counties_with_a_local_firm": 3,
+   "counties": 33
+  },
+  {
+   "state": "NM",
+   "practice": "immigration",
+   "records": 13,
+   "website_read": 13,
+   "quote_a_fact": 12,
+   "counties_with_a_local_firm": 3,
+   "counties": 33
+  },
+  {
+   "state": "NY",
+   "practice": "all",
+   "records": 4442,
+   "website_read": 4442,
+   "quote_a_fact": 4442,
+   "counties_with_a_local_firm": 60,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "estate-planning",
+   "records": 1341,
+   "website_read": 1341,
+   "quote_a_fact": 1341,
+   "counties_with_a_local_firm": 60,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "family-law",
+   "records": 995,
+   "website_read": 995,
+   "quote_a_fact": 995,
+   "counties_with_a_local_firm": 55,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "real-estate",
+   "records": 1448,
+   "website_read": 1448,
+   "quote_a_fact": 1448,
+   "counties_with_a_local_firm": 58,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "criminal-defense",
+   "records": 626,
+   "website_read": 626,
+   "quote_a_fact": 626,
+   "counties_with_a_local_firm": 50,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "landlord-tenant",
+   "records": 358,
+   "website_read": 358,
+   "quote_a_fact": 358,
+   "counties_with_a_local_firm": 42,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "personal-injury",
+   "records": 1373,
+   "website_read": 1373,
+   "quote_a_fact": 1373,
+   "counties_with_a_local_firm": 55,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "business-law",
+   "records": 1600,
+   "website_read": 1600,
+   "quote_a_fact": 1600,
+   "counties_with_a_local_firm": 56,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "employment-law",
+   "records": 551,
+   "website_read": 551,
+   "quote_a_fact": 551,
+   "counties_with_a_local_firm": 34,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "bankruptcy",
+   "records": 298,
+   "website_read": 298,
+   "quote_a_fact": 298,
+   "counties_with_a_local_firm": 44,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "intellectual-property",
+   "records": 244,
+   "website_read": 244,
+   "quote_a_fact": 244,
+   "counties_with_a_local_firm": 26,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "workers-comp",
+   "records": 234,
+   "website_read": 234,
+   "quote_a_fact": 234,
+   "counties_with_a_local_firm": 42,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "consumer-law",
+   "records": 58,
+   "website_read": 58,
+   "quote_a_fact": 58,
+   "counties_with_a_local_firm": 22,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "tax-law",
+   "records": 137,
+   "website_read": 137,
+   "quote_a_fact": 137,
+   "counties_with_a_local_firm": 22,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "elder-law",
+   "records": 381,
+   "website_read": 381,
+   "quote_a_fact": 381,
+   "counties_with_a_local_firm": 46,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "immigration",
+   "records": 423,
+   "website_read": 423,
+   "quote_a_fact": 423,
+   "counties_with_a_local_firm": 21,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "disability",
+   "records": 128,
+   "website_read": 128,
+   "quote_a_fact": 128,
+   "counties_with_a_local_firm": 40,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "adoption",
+   "records": 230,
+   "website_read": 230,
+   "quote_a_fact": 230,
+   "counties_with_a_local_firm": 49,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "construction-law",
+   "records": 115,
+   "website_read": 115,
+   "quote_a_fact": 115,
+   "counties_with_a_local_firm": 25,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "veterans-benefits",
+   "records": 14,
+   "website_read": 14,
+   "quote_a_fact": 14,
+   "counties_with_a_local_firm": 12,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "medical-malpractice",
+   "records": 305,
+   "website_read": 305,
+   "quote_a_fact": 305,
+   "counties_with_a_local_firm": 39,
+   "counties": 62
+  },
+  {
+   "state": "NY",
+   "practice": "insurance-claims",
+   "records": 50,
+   "website_read": 50,
+   "quote_a_fact": 50,
+   "counties_with_a_local_firm": 23,
+   "counties": 62
+  },
+  {
+   "state": "NC",
+   "practice": "all",
+   "records": 1875,
+   "website_read": 1875,
+   "quote_a_fact": 1875,
+   "counties_with_a_local_firm": 95,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "estate-planning",
+   "records": 638,
+   "website_read": 638,
+   "quote_a_fact": 638,
+   "counties_with_a_local_firm": 91,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "family-law",
+   "records": 572,
+   "website_read": 572,
+   "quote_a_fact": 572,
+   "counties_with_a_local_firm": 79,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "real-estate",
+   "records": 515,
+   "website_read": 515,
+   "quote_a_fact": 515,
+   "counties_with_a_local_firm": 89,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "criminal-defense",
+   "records": 532,
+   "website_read": 532,
+   "quote_a_fact": 532,
+   "counties_with_a_local_firm": 82,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "landlord-tenant",
+   "records": 76,
+   "website_read": 76,
+   "quote_a_fact": 76,
+   "counties_with_a_local_firm": 47,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "personal-injury",
+   "records": 508,
+   "website_read": 508,
+   "quote_a_fact": 508,
+   "counties_with_a_local_firm": 76,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "business-law",
+   "records": 413,
+   "website_read": 413,
+   "quote_a_fact": 413,
+   "counties_with_a_local_firm": 79,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "employment-law",
+   "records": 115,
+   "website_read": 115,
+   "quote_a_fact": 115,
+   "counties_with_a_local_firm": 37,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "bankruptcy",
+   "records": 100,
+   "website_read": 100,
+   "quote_a_fact": 100,
+   "counties_with_a_local_firm": 48,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "intellectual-property",
+   "records": 59,
+   "website_read": 59,
+   "quote_a_fact": 59,
+   "counties_with_a_local_firm": 18,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "workers-comp",
+   "records": 166,
+   "website_read": 166,
+   "quote_a_fact": 166,
+   "counties_with_a_local_firm": 52,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "consumer-law",
+   "records": 7,
+   "website_read": 7,
+   "quote_a_fact": 7,
+   "counties_with_a_local_firm": 6,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "tax-law",
+   "records": 39,
+   "website_read": 39,
+   "quote_a_fact": 39,
+   "counties_with_a_local_firm": 19,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "elder-law",
+   "records": 152,
+   "website_read": 152,
+   "quote_a_fact": 152,
+   "counties_with_a_local_firm": 52,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "immigration",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 24,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "disability",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 47,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "adoption",
+   "records": 221,
+   "website_read": 221,
+   "quote_a_fact": 221,
+   "counties_with_a_local_firm": 63,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "construction-law",
+   "records": 53,
+   "website_read": 53,
+   "quote_a_fact": 53,
+   "counties_with_a_local_firm": 31,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "veterans-benefits",
+   "records": 16,
+   "website_read": 16,
+   "quote_a_fact": 16,
+   "counties_with_a_local_firm": 15,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "medical-malpractice",
+   "records": 37,
+   "website_read": 37,
+   "quote_a_fact": 37,
+   "counties_with_a_local_firm": 24,
+   "counties": 100
+  },
+  {
+   "state": "NC",
+   "practice": "insurance-claims",
+   "records": 31,
+   "website_read": 31,
+   "quote_a_fact": 31,
+   "counties_with_a_local_firm": 18,
+   "counties": 100
+  },
+  {
+   "state": "OH",
+   "practice": "all",
+   "records": 1753,
+   "website_read": 1745,
+   "quote_a_fact": 1745,
+   "counties_with_a_local_firm": 84,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "estate-planning",
+   "records": 530,
+   "website_read": 522,
+   "quote_a_fact": 522,
+   "counties_with_a_local_firm": 78,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "family-law",
+   "records": 591,
+   "website_read": 591,
+   "quote_a_fact": 591,
+   "counties_with_a_local_firm": 82,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "real-estate",
+   "records": 397,
+   "website_read": 397,
+   "quote_a_fact": 397,
+   "counties_with_a_local_firm": 75,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "criminal-defense",
+   "records": 468,
+   "website_read": 468,
+   "quote_a_fact": 468,
+   "counties_with_a_local_firm": 72,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "landlord-tenant",
+   "records": 120,
+   "website_read": 120,
+   "quote_a_fact": 120,
+   "counties_with_a_local_firm": 53,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "personal-injury",
+   "records": 523,
+   "website_read": 523,
+   "quote_a_fact": 523,
+   "counties_with_a_local_firm": 74,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "business-law",
+   "records": 382,
+   "website_read": 382,
+   "quote_a_fact": 382,
+   "counties_with_a_local_firm": 75,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "employment-law",
+   "records": 149,
+   "website_read": 149,
+   "quote_a_fact": 149,
+   "counties_with_a_local_firm": 48,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "bankruptcy",
+   "records": 195,
+   "website_read": 195,
+   "quote_a_fact": 195,
+   "counties_with_a_local_firm": 55,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "intellectual-property",
+   "records": 54,
+   "website_read": 54,
+   "quote_a_fact": 54,
+   "counties_with_a_local_firm": 22,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "workers-comp",
+   "records": 104,
+   "website_read": 104,
+   "quote_a_fact": 104,
+   "counties_with_a_local_firm": 55,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "consumer-law",
+   "records": 18,
+   "website_read": 18,
+   "quote_a_fact": 18,
+   "counties_with_a_local_firm": 15,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "tax-law",
+   "records": 35,
+   "website_read": 35,
+   "quote_a_fact": 35,
+   "counties_with_a_local_firm": 21,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "elder-law",
+   "records": 160,
+   "website_read": 160,
+   "quote_a_fact": 160,
+   "counties_with_a_local_firm": 59,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "immigration",
+   "records": 57,
+   "website_read": 57,
+   "quote_a_fact": 57,
+   "counties_with_a_local_firm": 15,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "disability",
+   "records": 55,
+   "website_read": 55,
+   "quote_a_fact": 55,
+   "counties_with_a_local_firm": 44,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "adoption",
+   "records": 268,
+   "website_read": 268,
+   "quote_a_fact": 268,
+   "counties_with_a_local_firm": 72,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "construction-law",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 20,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "veterans-benefits",
+   "records": 11,
+   "website_read": 11,
+   "quote_a_fact": 11,
+   "counties_with_a_local_firm": 10,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "medical-malpractice",
+   "records": 88,
+   "website_read": 88,
+   "quote_a_fact": 88,
+   "counties_with_a_local_firm": 29,
+   "counties": 88
+  },
+  {
+   "state": "OH",
+   "practice": "insurance-claims",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 19,
+   "counties": 88
+  },
+  {
+   "state": "OK",
+   "practice": "all",
+   "records": 737,
+   "website_read": 737,
+   "quote_a_fact": 735,
+   "counties_with_a_local_firm": 55,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "estate-planning",
+   "records": 379,
+   "website_read": 379,
+   "quote_a_fact": 378,
+   "counties_with_a_local_firm": 49,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "family-law",
+   "records": 303,
+   "website_read": 303,
+   "quote_a_fact": 303,
+   "counties_with_a_local_firm": 47,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "real-estate",
+   "records": 170,
+   "website_read": 170,
+   "quote_a_fact": 169,
+   "counties_with_a_local_firm": 44,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "landlord-tenant",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 10,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "business-law",
+   "records": 262,
+   "website_read": 262,
+   "quote_a_fact": 262,
+   "counties_with_a_local_firm": 35,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "employment-law",
+   "records": 63,
+   "website_read": 63,
+   "quote_a_fact": 63,
+   "counties_with_a_local_firm": 7,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "bankruptcy",
+   "records": 72,
+   "website_read": 72,
+   "quote_a_fact": 72,
+   "counties_with_a_local_firm": 15,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "workers-comp",
+   "records": 53,
+   "website_read": 53,
+   "quote_a_fact": 53,
+   "counties_with_a_local_firm": 15,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "consumer-law",
+   "records": 10,
+   "website_read": 10,
+   "quote_a_fact": 10,
+   "counties_with_a_local_firm": 3,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "tax-law",
+   "records": 26,
+   "website_read": 26,
+   "quote_a_fact": 26,
+   "counties_with_a_local_firm": 9,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "immigration",
+   "records": 27,
+   "website_read": 27,
+   "quote_a_fact": 27,
+   "counties_with_a_local_firm": 6,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "construction-law",
+   "records": 25,
+   "website_read": 25,
+   "quote_a_fact": 25,
+   "counties_with_a_local_firm": 10,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "veterans-benefits",
+   "records": 4,
+   "website_read": 4,
+   "quote_a_fact": 4,
+   "counties_with_a_local_firm": 3,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "medical-malpractice",
+   "records": 39,
+   "website_read": 39,
+   "quote_a_fact": 39,
+   "counties_with_a_local_firm": 7,
+   "counties": 77
+  },
+  {
+   "state": "OK",
+   "practice": "insurance-claims",
+   "records": 64,
+   "website_read": 64,
+   "quote_a_fact": 64,
+   "counties_with_a_local_firm": 16,
+   "counties": 77
+  },
+  {
+   "state": "OR",
+   "practice": "all",
+   "records": 805,
+   "website_read": 805,
+   "quote_a_fact": 805,
+   "counties_with_a_local_firm": 28,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "estate-planning",
+   "records": 363,
+   "website_read": 363,
+   "quote_a_fact": 363,
+   "counties_with_a_local_firm": 26,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "family-law",
+   "records": 214,
+   "website_read": 214,
+   "quote_a_fact": 214,
+   "counties_with_a_local_firm": 26,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "real-estate",
+   "records": 220,
+   "website_read": 220,
+   "quote_a_fact": 220,
+   "counties_with_a_local_firm": 25,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "landlord-tenant",
+   "records": 41,
+   "website_read": 41,
+   "quote_a_fact": 41,
+   "counties_with_a_local_firm": 12,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "business-law",
+   "records": 323,
+   "website_read": 323,
+   "quote_a_fact": 323,
+   "counties_with_a_local_firm": 26,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "employment-law",
+   "records": 118,
+   "website_read": 118,
+   "quote_a_fact": 118,
+   "counties_with_a_local_firm": 18,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "bankruptcy",
+   "records": 50,
+   "website_read": 50,
+   "quote_a_fact": 50,
+   "counties_with_a_local_firm": 12,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "workers-comp",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 15,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "consumer-law",
+   "records": 16,
+   "website_read": 16,
+   "quote_a_fact": 16,
+   "counties_with_a_local_firm": 8,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "tax-law",
+   "records": 33,
+   "website_read": 33,
+   "quote_a_fact": 33,
+   "counties_with_a_local_firm": 8,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "immigration",
+   "records": 38,
+   "website_read": 38,
+   "quote_a_fact": 38,
+   "counties_with_a_local_firm": 8,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "construction-law",
+   "records": 46,
+   "website_read": 46,
+   "quote_a_fact": 46,
+   "counties_with_a_local_firm": 9,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "veterans-benefits",
+   "records": 2,
+   "website_read": 2,
+   "quote_a_fact": 2,
+   "counties_with_a_local_firm": 2,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "medical-malpractice",
+   "records": 32,
+   "website_read": 32,
+   "quote_a_fact": 32,
+   "counties_with_a_local_firm": 11,
+   "counties": 36
+  },
+  {
+   "state": "OR",
+   "practice": "insurance-claims",
+   "records": 23,
+   "website_read": 23,
+   "quote_a_fact": 23,
+   "counties_with_a_local_firm": 8,
+   "counties": 36
+  },
+  {
+   "state": "PA",
+   "practice": "all",
+   "records": 3203,
+   "website_read": 3203,
+   "quote_a_fact": 3203,
+   "counties_with_a_local_firm": 64,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "estate-planning",
+   "records": 1305,
+   "website_read": 1305,
+   "quote_a_fact": 1305,
+   "counties_with_a_local_firm": 63,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "family-law",
+   "records": 924,
+   "website_read": 924,
+   "quote_a_fact": 924,
+   "counties_with_a_local_firm": 60,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "real-estate",
+   "records": 866,
+   "website_read": 866,
+   "quote_a_fact": 866,
+   "counties_with_a_local_firm": 58,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "criminal-defense",
+   "records": 710,
+   "website_read": 710,
+   "quote_a_fact": 710,
+   "counties_with_a_local_firm": 56,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "landlord-tenant",
+   "records": 156,
+   "website_read": 156,
+   "quote_a_fact": 156,
+   "counties_with_a_local_firm": 39,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "personal-injury",
+   "records": 1010,
+   "website_read": 1010,
+   "quote_a_fact": 1010,
+   "counties_with_a_local_firm": 61,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "business-law",
+   "records": 1161,
+   "website_read": 1161,
+   "quote_a_fact": 1161,
+   "counties_with_a_local_firm": 55,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "employment-law",
+   "records": 440,
+   "website_read": 440,
+   "quote_a_fact": 440,
+   "counties_with_a_local_firm": 42,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "bankruptcy",
+   "records": 241,
+   "website_read": 241,
+   "quote_a_fact": 241,
+   "counties_with_a_local_firm": 44,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "intellectual-property",
+   "records": 153,
+   "website_read": 153,
+   "quote_a_fact": 153,
+   "counties_with_a_local_firm": 25,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "workers-comp",
+   "records": 308,
+   "website_read": 308,
+   "quote_a_fact": 308,
+   "counties_with_a_local_firm": 50,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "consumer-law",
+   "records": 101,
+   "website_read": 101,
+   "quote_a_fact": 101,
+   "counties_with_a_local_firm": 31,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "tax-law",
+   "records": 119,
+   "website_read": 119,
+   "quote_a_fact": 119,
+   "counties_with_a_local_firm": 21,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "elder-law",
+   "records": 238,
+   "website_read": 238,
+   "quote_a_fact": 238,
+   "counties_with_a_local_firm": 46,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "immigration",
+   "records": 115,
+   "website_read": 115,
+   "quote_a_fact": 115,
+   "counties_with_a_local_firm": 21,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "disability",
+   "records": 153,
+   "website_read": 153,
+   "quote_a_fact": 153,
+   "counties_with_a_local_firm": 44,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "adoption",
+   "records": 454,
+   "website_read": 454,
+   "quote_a_fact": 454,
+   "counties_with_a_local_firm": 56,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "construction-law",
+   "records": 86,
+   "website_read": 86,
+   "quote_a_fact": 86,
+   "counties_with_a_local_firm": 18,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "veterans-benefits",
+   "records": 18,
+   "website_read": 18,
+   "quote_a_fact": 18,
+   "counties_with_a_local_firm": 15,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "medical-malpractice",
+   "records": 261,
+   "website_read": 261,
+   "quote_a_fact": 261,
+   "counties_with_a_local_firm": 40,
+   "counties": 67
+  },
+  {
+   "state": "PA",
+   "practice": "insurance-claims",
+   "records": 86,
+   "website_read": 86,
+   "quote_a_fact": 86,
+   "counties_with_a_local_firm": 25,
+   "counties": 67
+  },
+  {
+   "state": "TN",
+   "practice": "all",
+   "records": 1702,
+   "website_read": 1702,
+   "quote_a_fact": 1702,
+   "counties_with_a_local_firm": 81,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "estate-planning",
+   "records": 714,
+   "website_read": 714,
+   "quote_a_fact": 714,
+   "counties_with_a_local_firm": 76,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "family-law",
+   "records": 627,
+   "website_read": 627,
+   "quote_a_fact": 627,
+   "counties_with_a_local_firm": 77,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "real-estate",
+   "records": 388,
+   "website_read": 388,
+   "quote_a_fact": 388,
+   "counties_with_a_local_firm": 67,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "criminal-defense",
+   "records": 440,
+   "website_read": 440,
+   "quote_a_fact": 440,
+   "counties_with_a_local_firm": 62,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "landlord-tenant",
+   "records": 88,
+   "website_read": 88,
+   "quote_a_fact": 88,
+   "counties_with_a_local_firm": 33,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "personal-injury",
+   "records": 493,
+   "website_read": 493,
+   "quote_a_fact": 493,
+   "counties_with_a_local_firm": 61,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "business-law",
+   "records": 568,
+   "website_read": 568,
+   "quote_a_fact": 568,
+   "counties_with_a_local_firm": 60,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "employment-law",
+   "records": 191,
+   "website_read": 191,
+   "quote_a_fact": 191,
+   "counties_with_a_local_firm": 27,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "bankruptcy",
+   "records": 136,
+   "website_read": 136,
+   "quote_a_fact": 136,
+   "counties_with_a_local_firm": 34,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "intellectual-property",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 10,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "workers-comp",
+   "records": 70,
+   "website_read": 70,
+   "quote_a_fact": 70,
+   "counties_with_a_local_firm": 29,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "consumer-law",
+   "records": 20,
+   "website_read": 20,
+   "quote_a_fact": 20,
+   "counties_with_a_local_firm": 7,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "tax-law",
+   "records": 29,
+   "website_read": 29,
+   "quote_a_fact": 29,
+   "counties_with_a_local_firm": 8,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "elder-law",
+   "records": 204,
+   "website_read": 204,
+   "quote_a_fact": 204,
+   "counties_with_a_local_firm": 40,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "immigration",
+   "records": 62,
+   "website_read": 62,
+   "quote_a_fact": 62,
+   "counties_with_a_local_firm": 12,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "disability",
+   "records": 91,
+   "website_read": 91,
+   "quote_a_fact": 91,
+   "counties_with_a_local_firm": 36,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "adoption",
+   "records": 305,
+   "website_read": 305,
+   "quote_a_fact": 305,
+   "counties_with_a_local_firm": 66,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "construction-law",
+   "records": 48,
+   "website_read": 48,
+   "quote_a_fact": 48,
+   "counties_with_a_local_firm": 16,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "veterans-benefits",
+   "records": 11,
+   "website_read": 11,
+   "quote_a_fact": 11,
+   "counties_with_a_local_firm": 10,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "medical-malpractice",
+   "records": 54,
+   "website_read": 54,
+   "quote_a_fact": 54,
+   "counties_with_a_local_firm": 17,
+   "counties": 95
+  },
+  {
+   "state": "TN",
+   "practice": "insurance-claims",
+   "records": 26,
+   "website_read": 26,
+   "quote_a_fact": 26,
+   "counties_with_a_local_firm": 11,
+   "counties": 95
+  },
+  {
+   "state": "TX",
+   "practice": "all",
+   "records": 10423,
+   "website_read": 9706,
+   "quote_a_fact": 9664,
+   "counties_with_a_local_firm": 184,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "estate-planning",
+   "records": 3592,
+   "website_read": 3038,
+   "quote_a_fact": 3020,
+   "counties_with_a_local_firm": 169,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "family-law",
+   "records": 2165,
+   "website_read": 2118,
+   "quote_a_fact": 2116,
+   "counties_with_a_local_firm": 146,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "real-estate",
+   "records": 1923,
+   "website_read": 1909,
+   "quote_a_fact": 1908,
+   "counties_with_a_local_firm": 134,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "criminal-defense",
+   "records": 2002,
+   "website_read": 1958,
+   "quote_a_fact": 1951,
+   "counties_with_a_local_firm": 128,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "landlord-tenant",
+   "records": 317,
+   "website_read": 317,
+   "quote_a_fact": 317,
+   "counties_with_a_local_firm": 54,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "personal-injury",
+   "records": 2808,
+   "website_read": 2768,
+   "quote_a_fact": 2765,
+   "counties_with_a_local_firm": 136,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "business-law",
+   "records": 3594,
+   "website_read": 3548,
+   "quote_a_fact": 3542,
+   "counties_with_a_local_firm": 132,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "employment-law",
+   "records": 871,
+   "website_read": 860,
+   "quote_a_fact": 857,
+   "counties_with_a_local_firm": 64,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "bankruptcy",
+   "records": 402,
+   "website_read": 398,
+   "quote_a_fact": 398,
+   "counties_with_a_local_firm": 56,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "intellectual-property",
+   "records": 590,
+   "website_read": 590,
+   "quote_a_fact": 590,
+   "counties_with_a_local_firm": 40,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "workers-comp",
+   "records": 145,
+   "website_read": 145,
+   "quote_a_fact": 144,
+   "counties_with_a_local_firm": 35,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "consumer-law",
+   "records": 180,
+   "website_read": 180,
+   "quote_a_fact": 180,
+   "counties_with_a_local_firm": 48,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "tax-law",
+   "records": 253,
+   "website_read": 249,
+   "quote_a_fact": 249,
+   "counties_with_a_local_firm": 38,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "elder-law",
+   "records": 411,
+   "website_read": 411,
+   "quote_a_fact": 411,
+   "counties_with_a_local_firm": 77,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "immigration",
+   "records": 684,
+   "website_read": 674,
+   "quote_a_fact": 671,
+   "counties_with_a_local_firm": 47,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "disability",
+   "records": 98,
+   "website_read": 98,
+   "quote_a_fact": 98,
+   "counties_with_a_local_firm": 36,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "adoption",
+   "records": 918,
+   "website_read": 918,
+   "quote_a_fact": 918,
+   "counties_with_a_local_firm": 110,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "construction-law",
+   "records": 359,
+   "website_read": 359,
+   "quote_a_fact": 359,
+   "counties_with_a_local_firm": 51,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "veterans-benefits",
+   "records": 31,
+   "website_read": 31,
+   "quote_a_fact": 31,
+   "counties_with_a_local_firm": 27,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "medical-malpractice",
+   "records": 213,
+   "website_read": 213,
+   "quote_a_fact": 213,
+   "counties_with_a_local_firm": 43,
+   "counties": 254
+  },
+  {
+   "state": "TX",
+   "practice": "insurance-claims",
+   "records": 291,
+   "website_read": 291,
+   "quote_a_fact": 291,
+   "counties_with_a_local_firm": 43,
+   "counties": 254
+  },
+  {
+   "state": "UT",
+   "practice": "all",
+   "records": 564,
+   "website_read": 564,
+   "quote_a_fact": 564,
+   "counties_with_a_local_firm": 19,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "estate-planning",
+   "records": 246,
+   "website_read": 246,
+   "quote_a_fact": 246,
+   "counties_with_a_local_firm": 17,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "family-law",
+   "records": 233,
+   "website_read": 233,
+   "quote_a_fact": 233,
+   "counties_with_a_local_firm": 17,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "real-estate",
+   "records": 129,
+   "website_read": 129,
+   "quote_a_fact": 129,
+   "counties_with_a_local_firm": 11,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "landlord-tenant",
+   "records": 32,
+   "website_read": 32,
+   "quote_a_fact": 32,
+   "counties_with_a_local_firm": 8,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "business-law",
+   "records": 256,
+   "website_read": 256,
+   "quote_a_fact": 256,
+   "counties_with_a_local_firm": 14,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "employment-law",
+   "records": 64,
+   "website_read": 64,
+   "quote_a_fact": 64,
+   "counties_with_a_local_firm": 9,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "bankruptcy",
+   "records": 55,
+   "website_read": 55,
+   "quote_a_fact": 55,
+   "counties_with_a_local_firm": 6,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "workers-comp",
+   "records": 13,
+   "website_read": 13,
+   "quote_a_fact": 13,
+   "counties_with_a_local_firm": 4,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "consumer-law",
+   "records": 5,
+   "website_read": 5,
+   "quote_a_fact": 5,
+   "counties_with_a_local_firm": 4,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "tax-law",
+   "records": 30,
+   "website_read": 30,
+   "quote_a_fact": 30,
+   "counties_with_a_local_firm": 7,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "immigration",
+   "records": 38,
+   "website_read": 38,
+   "quote_a_fact": 38,
+   "counties_with_a_local_firm": 7,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "construction-law",
+   "records": 23,
+   "website_read": 23,
+   "quote_a_fact": 23,
+   "counties_with_a_local_firm": 6,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "veterans-benefits",
+   "records": 4,
+   "website_read": 4,
+   "quote_a_fact": 4,
+   "counties_with_a_local_firm": 3,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "medical-malpractice",
+   "records": 15,
+   "website_read": 15,
+   "quote_a_fact": 15,
+   "counties_with_a_local_firm": 6,
+   "counties": 29
+  },
+  {
+   "state": "UT",
+   "practice": "insurance-claims",
+   "records": 13,
+   "website_read": 13,
+   "quote_a_fact": 13,
+   "counties_with_a_local_firm": 3,
+   "counties": 29
+  },
+  {
+   "state": "VA",
+   "practice": "all",
+   "records": 2133,
+   "website_read": 2133,
+   "quote_a_fact": 2133,
+   "counties_with_a_local_firm": 116,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "estate-planning",
+   "records": 723,
+   "website_read": 723,
+   "quote_a_fact": 723,
+   "counties_with_a_local_firm": 107,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "family-law",
+   "records": 655,
+   "website_read": 655,
+   "quote_a_fact": 655,
+   "counties_with_a_local_firm": 102,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "real-estate",
+   "records": 509,
+   "website_read": 509,
+   "quote_a_fact": 509,
+   "counties_with_a_local_firm": 100,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "criminal-defense",
+   "records": 592,
+   "website_read": 592,
+   "quote_a_fact": 592,
+   "counties_with_a_local_firm": 93,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "landlord-tenant",
+   "records": 119,
+   "website_read": 119,
+   "quote_a_fact": 119,
+   "counties_with_a_local_firm": 47,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "personal-injury",
+   "records": 527,
+   "website_read": 527,
+   "quote_a_fact": 527,
+   "counties_with_a_local_firm": 93,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "business-law",
+   "records": 750,
+   "website_read": 750,
+   "quote_a_fact": 750,
+   "counties_with_a_local_firm": 97,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "employment-law",
+   "records": 195,
+   "website_read": 195,
+   "quote_a_fact": 195,
+   "counties_with_a_local_firm": 37,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "bankruptcy",
+   "records": 132,
+   "website_read": 132,
+   "quote_a_fact": 132,
+   "counties_with_a_local_firm": 49,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "intellectual-property",
+   "records": 165,
+   "website_read": 165,
+   "quote_a_fact": 165,
+   "counties_with_a_local_firm": 34,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "workers-comp",
+   "records": 113,
+   "website_read": 113,
+   "quote_a_fact": 113,
+   "counties_with_a_local_firm": 50,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "consumer-law",
+   "records": 28,
+   "website_read": 28,
+   "quote_a_fact": 28,
+   "counties_with_a_local_firm": 17,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "tax-law",
+   "records": 58,
+   "website_read": 58,
+   "quote_a_fact": 58,
+   "counties_with_a_local_firm": 26,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "elder-law",
+   "records": 216,
+   "website_read": 216,
+   "quote_a_fact": 216,
+   "counties_with_a_local_firm": 72,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "immigration",
+   "records": 175,
+   "website_read": 175,
+   "quote_a_fact": 175,
+   "counties_with_a_local_firm": 26,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "disability",
+   "records": 49,
+   "website_read": 49,
+   "quote_a_fact": 49,
+   "counties_with_a_local_firm": 50,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "adoption",
+   "records": 245,
+   "website_read": 245,
+   "quote_a_fact": 245,
+   "counties_with_a_local_firm": 76,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "construction-law",
+   "records": 67,
+   "website_read": 67,
+   "quote_a_fact": 67,
+   "counties_with_a_local_firm": 28,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "veterans-benefits",
+   "records": 18,
+   "website_read": 18,
+   "quote_a_fact": 18,
+   "counties_with_a_local_firm": 22,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "medical-malpractice",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 36,
+   "counties": 133
+  },
+  {
+   "state": "VA",
+   "practice": "insurance-claims",
+   "records": 18,
+   "website_read": 18,
+   "quote_a_fact": 18,
+   "counties_with_a_local_firm": 16,
+   "counties": 133
+  },
+  {
+   "state": "WA",
+   "practice": "all",
+   "records": 2222,
+   "website_read": 2222,
+   "quote_a_fact": 2222,
+   "counties_with_a_local_firm": 35,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "estate-planning",
+   "records": 713,
+   "website_read": 713,
+   "quote_a_fact": 713,
+   "counties_with_a_local_firm": 34,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "family-law",
+   "records": 521,
+   "website_read": 521,
+   "quote_a_fact": 521,
+   "counties_with_a_local_firm": 30,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "real-estate",
+   "records": 495,
+   "website_read": 495,
+   "quote_a_fact": 495,
+   "counties_with_a_local_firm": 33,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "criminal-defense",
+   "records": 372,
+   "website_read": 372,
+   "quote_a_fact": 372,
+   "counties_with_a_local_firm": 30,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "landlord-tenant",
+   "records": 124,
+   "website_read": 124,
+   "quote_a_fact": 124,
+   "counties_with_a_local_firm": 24,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "personal-injury",
+   "records": 651,
+   "website_read": 651,
+   "quote_a_fact": 651,
+   "counties_with_a_local_firm": 29,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "business-law",
+   "records": 626,
+   "website_read": 626,
+   "quote_a_fact": 626,
+   "counties_with_a_local_firm": 30,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "employment-law",
+   "records": 235,
+   "website_read": 235,
+   "quote_a_fact": 235,
+   "counties_with_a_local_firm": 21,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "bankruptcy",
+   "records": 128,
+   "website_read": 128,
+   "quote_a_fact": 128,
+   "counties_with_a_local_firm": 17,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "intellectual-property",
+   "records": 126,
+   "website_read": 126,
+   "quote_a_fact": 126,
+   "counties_with_a_local_firm": 12,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "workers-comp",
+   "records": 90,
+   "website_read": 90,
+   "quote_a_fact": 90,
+   "counties_with_a_local_firm": 16,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "consumer-law",
+   "records": 27,
+   "website_read": 27,
+   "quote_a_fact": 27,
+   "counties_with_a_local_firm": 8,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "tax-law",
+   "records": 58,
+   "website_read": 58,
+   "quote_a_fact": 58,
+   "counties_with_a_local_firm": 14,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "elder-law",
+   "records": 147,
+   "website_read": 147,
+   "quote_a_fact": 147,
+   "counties_with_a_local_firm": 22,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "immigration",
+   "records": 129,
+   "website_read": 129,
+   "quote_a_fact": 129,
+   "counties_with_a_local_firm": 14,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "disability",
+   "records": 51,
+   "website_read": 51,
+   "quote_a_fact": 51,
+   "counties_with_a_local_firm": 18,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "construction-law",
+   "records": 75,
+   "website_read": 75,
+   "quote_a_fact": 75,
+   "counties_with_a_local_firm": 14,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "veterans-benefits",
+   "records": 11,
+   "website_read": 11,
+   "quote_a_fact": 11,
+   "counties_with_a_local_firm": 8,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "medical-malpractice",
+   "records": 71,
+   "website_read": 71,
+   "quote_a_fact": 71,
+   "counties_with_a_local_firm": 11,
+   "counties": 39
+  },
+  {
+   "state": "WA",
+   "practice": "insurance-claims",
+   "records": 78,
+   "website_read": 78,
+   "quote_a_fact": 78,
+   "counties_with_a_local_firm": 15,
+   "counties": 39
+  },
+  {
+   "state": "WI",
+   "practice": "all",
+   "records": 1125,
+   "website_read": 1125,
+   "quote_a_fact": 1125,
+   "counties_with_a_local_firm": 66,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "estate-planning",
+   "records": 499,
+   "website_read": 499,
+   "quote_a_fact": 499,
+   "counties_with_a_local_firm": 62,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "family-law",
+   "records": 351,
+   "website_read": 351,
+   "quote_a_fact": 351,
+   "counties_with_a_local_firm": 57,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "real-estate",
+   "records": 344,
+   "website_read": 344,
+   "quote_a_fact": 344,
+   "counties_with_a_local_firm": 56,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "criminal-defense",
+   "records": 280,
+   "website_read": 280,
+   "quote_a_fact": 280,
+   "counties_with_a_local_firm": 47,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "landlord-tenant",
+   "records": 79,
+   "website_read": 79,
+   "quote_a_fact": 79,
+   "counties_with_a_local_firm": 30,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "personal-injury",
+   "records": 251,
+   "website_read": 251,
+   "quote_a_fact": 251,
+   "counties_with_a_local_firm": 45,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "business-law",
+   "records": 385,
+   "website_read": 385,
+   "quote_a_fact": 385,
+   "counties_with_a_local_firm": 54,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "employment-law",
+   "records": 124,
+   "website_read": 124,
+   "quote_a_fact": 124,
+   "counties_with_a_local_firm": 29,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "bankruptcy",
+   "records": 105,
+   "website_read": 105,
+   "quote_a_fact": 105,
+   "counties_with_a_local_firm": 35,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "intellectual-property",
+   "records": 36,
+   "website_read": 36,
+   "quote_a_fact": 36,
+   "counties_with_a_local_firm": 10,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "workers-comp",
+   "records": 67,
+   "website_read": 67,
+   "quote_a_fact": 67,
+   "counties_with_a_local_firm": 25,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "consumer-law",
+   "records": 24,
+   "website_read": 24,
+   "quote_a_fact": 24,
+   "counties_with_a_local_firm": 12,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "tax-law",
+   "records": 39,
+   "website_read": 39,
+   "quote_a_fact": 39,
+   "counties_with_a_local_firm": 16,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "elder-law",
+   "records": 111,
+   "website_read": 111,
+   "quote_a_fact": 111,
+   "counties_with_a_local_firm": 36,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "immigration",
+   "records": 37,
+   "website_read": 37,
+   "quote_a_fact": 37,
+   "counties_with_a_local_firm": 12,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "disability",
+   "records": 37,
+   "website_read": 37,
+   "quote_a_fact": 37,
+   "counties_with_a_local_firm": 17,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "adoption",
+   "records": 124,
+   "website_read": 124,
+   "quote_a_fact": 124,
+   "counties_with_a_local_firm": 39,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "construction-law",
+   "records": 37,
+   "website_read": 37,
+   "quote_a_fact": 37,
+   "counties_with_a_local_firm": 14,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "veterans-benefits",
+   "records": 5,
+   "website_read": 5,
+   "quote_a_fact": 5,
+   "counties_with_a_local_firm": 5,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "medical-malpractice",
+   "records": 21,
+   "website_read": 21,
+   "quote_a_fact": 21,
+   "counties_with_a_local_firm": 9,
+   "counties": 72
+  },
+  {
+   "state": "WI",
+   "practice": "insurance-claims",
+   "records": 23,
+   "website_read": 23,
+   "quote_a_fact": 23,
+   "counties_with_a_local_firm": 12,
+   "counties": 72
+  }
+ ],
+ "rosters": [
+  {
+   "state": "TX",
+   "roster": "State Bar of Texas members who list wills, trusts or probate as a practice area (the Bar's practice-area report)",
+   "received": "2026-11-03",
+   "in_state": 11557,
+   "named_on_a_published_record": 2549,
+   "how": "matched to the firm's listing by the phone number or firm name the Bar has on file, as each record shows"
+  },
+  {
+   "state": "MN",
+   "roster": "Lawyers and judges on the Minnesota Lawyer Registration Office's public list (names, cities and ZIP codes)",
+   "received": "2026-11-06",
+   "in_state": 37106,
+   "named_on_a_published_record": 2008,
+   "how": "matched by first and last name; names two attorneys on the roster share are left out, so this is a floor"
+  },
+  {
+   "state": "AR",
+   "roster": "Active attorneys on the Arkansas Supreme Court's attorney roll",
+   "received": "2026-11-06",
+   "in_state": 7716,
+   "named_on_a_published_record": null,
+   "how": null
+  },
+  {
+   "state": "OH",
+   "roster": "Active attorneys registered with the Supreme Court of Ohio",
+   "received": "2026-11-07",
+   "in_state": 34135,
+   "named_on_a_published_record": 2558,
+   "how": "matched by first and last name; names two attorneys on the roster share are left out, so this is a floor"
+  }
+ ],
+ "corrections": {
+  "received": 7,
+  "fixed": 4,
+  "as_of": "2026-12-07"
+ },
+ "error_rates": {
+  "checked": "2026-11-07",
+  "by": "Study 3 (adversarial review by an AI auditor commissioned by Verified Lawyers: Claude Fable 5.1, from Anthropic)",
+  "sample": "63 records drawn at random (seed 20261107) from 48,308",
+  "facts": 536,
+  "checkable": 452,
+  "interval": "Wilson 95%",
+  "quotes_word_for_word": [
+   199,
+   204,
+   "94.4-98.9%"
+  ],
+  "quotes_misleading": [
+   4,
+   204,
+   "0.8-4.9%"
+  ],
+  "facts_misleading": [
+   4,
+   452,
+   "0.3-2.3%"
+  ],
+  "listing_facts_not_confirmed": [
+   73,
+   452,
+   "13.0-19.8%"
+  ],
+  "closed_or_retired": [
+   0,
+   452,
+   "0.0-0.8%"
+  ],
+  "sites_refusing_an_automated_reread": [
+   9,
+   61,
+   "8.0-25.7%"
+  ]
+ }
+}
